@@ -7,25 +7,15 @@ opcional: false
 
 Vimos distintas operaciones que podemos realizar conectando con el *Modelo de Objetos del Documento* (DOM, por sus siglas en inglés). [Referencia en MDN](https://developer.mozilla.org/es/docs/Web/API/Document_object_model/Using_the_Document_Object_Model)
 
-## Interfaces y APIs del navegador
+## El DOM como API del navegador
 
-### Interfaz
+Una **API** (*Application Programming Interface*) es un conjunto de reglas y funciones que permite que un programa se comunique con otro. El navegador expone varias APIs para que nuestro código JavaScript interactúe con la página; una de las más importantes es el **DOM** (*Document Object Model*).
 
-> Interfaz (del inglés Interface)
-> : Conexión o frontera común entre dos aparatos o sistemas independientes.
-> : (Informática) Conexión, física o lógica, entre una computadora y el usuario, un dispositivo periférico o un enlace de comunicaciones.
->
-> Fuente: [RAE](https://dle.rae.es/interfaz)
-
-### API
-
-> Una API (del inglés, application programming interface, en español, interfaz de programación de aplicaciones) es una pieza de código que permite a diferentes aplicaciones comunicarse entre sí y compartir información y funcionalidades. Una API es un intermediario entre dos sistemas, que permite que una aplicación se comunique con otra y pida datos o acciones específicas.
->
-> Fuente: [Wikipedia](https://es.wikipedia.org/wiki/API)
+A través del DOM, el navegador representa el documento HTML como objetos y métodos que podemos leer y modificar desde JavaScript. En [6.1: Arquitectura](/temas/6-api/1-arquitectura/) ampliamos el concepto general de interfaces y APIs para comunicarnos con servidores externos.
 
 ## Organización en Árbol
 
-Podemos pensar la representación del documento HTML como una estructura de árbol, donde encontramos nodos, ramas y hojas todos partiendo desde un nodo raíz.
+Al igual que la [jerarquía en árbol de HTML](/temas/2-html/1-html/#jerarquía-en-árbol), el DOM representa el documento como un árbol de nodos (raíz, padres, hijos y hojas) que JavaScript puede recorrer y modificar en tiempo real.
 
 ![Representación en árbol de los nodos de un documento HTML en el DOM](/img/dom-tree.png)
 
@@ -76,65 +66,51 @@ Algunas posibilidades frecuentes:
 
 ## Eventos básicos
 
-En JavaScript, los eventos son acciones que ocurren en la página web y a las que podemos responder con código, como un clic en un botón, el envío de un formulario, mover el mouse o presionar una tecla.
+En JavaScript, los eventos son acciones que ocurren en la página web y a las que podemos responder con código, como un clic en un botón, el envío de un formulario o escribir en un campo de texto.
 
-Para reaccionar a los eventos se utilizan **_manejadores de eventos_ (event handlers)**, que son funciones que se ejecutan cuando ocurre un evento específico.
-
-Se puede asociar directo desde HTML con el atributo `onclick="miFuncion()"`:
-
-```html
-<!-- Evento desde HTML -->
-<button onclick="miFuncion()">
-	Hacer Algo
-</button>
-
-<script>
-	// se define el handler de evento desde JS
-	function miFuncion() {
-		console.log("Hice Algo!");
-	}
-</script>
-```
-
-O también se puede asociar desde JS usando el DOM con `addEventListener()`:
-
-```html
-<!-- No se asocia desde HTML -->
-<button>
-	Hacer Algo
-</button>
-
-<script>
-	// se define el handler de evento desde JS
-	function miFuncion() {
-		console.log("Hice Algo!");
-	}
-
-	// y también se asocia el evento al elemento desde JS
-	document.querySelector('button').addEventListener('click', miFuncion);
-</script>
-```
-
-### Ejemplo: `Click` en botón
+Para reaccionar a un evento asociamos una función —llamada **_manejador de eventos_ (event handler)**— a un elemento del DOM usando `addEventListener(tipoDeEvento, funcion)`:
 
 ```html
 <button id="boton">Hacé click</button>
 
 <script>
-  // la función que quiero ejecutar al hacer click
+  // 1. Definimos la función que se ejecuta al hacer click
   function clickHandler() {
     alert("Hiciste click en el botón!");
   }
 
-  // asocio función al elemento
+  // 2. Seleccionamos el elemento y asociamos el evento desde JS
   const boton = document.querySelector('#boton');
   boton.addEventListener("click", clickHandler);
 </script>
 ```
 
+> Notá que a `addEventListener` le pasamos la **referencia** a la función (`clickHandler`, sin paréntesis), no el resultado de llamarla (`clickHandler()`).
+
 ---
 
 ## Detalles adicionales
+
+<details>
+    <summary>Eventos inline en HTML (<code>onclick</code>)</summary>
+
+También es posible asociar un evento directamente en la etiqueta HTML mediante atributos como `onclick`:
+
+```html
+<button onclick="miFuncion()">
+	Hacer Algo
+</button>
+
+<script>
+	function miFuncion() {
+		console.log("Hice Algo!");
+	}
+</script>
+```
+
+En este curso preferimos `addEventListener()` para mantener separados el HTML y el JavaScript y poder asociar múltiples manejadores a un mismo elemento.
+
+</details>
 
 <details>
     <summary>Métodos alternativos de búsqueda en el DOM</summary>
