@@ -49,6 +49,8 @@ Cada equipo deberá usar un tablero de tareas (estilo Kanban) para organizar:
 
 La herramienta la elige el equipo (puede ser Trello, Jira, Notion, GitHub Projects, etc.). El tablero se usará también para mostrar el progreso durante las reuniones de revisión.
 
+Para organizar el trabajo en equipo y el repositorio, consultar las guías de apoyo al pie de esta página: [GitHub dentro de VS Code](/temas/7-integrador/guia-github-vscode/) y [Tablero Kanban de Tareas](/temas/7-integrador/guia-kanban/).
+
 ## Evaluación
 
 La evaluación es continua (iteración por iteración) y se centra en el proceso: cómo evolucionan, se organizan y resuelven problemas, no solo en el resultado final.
