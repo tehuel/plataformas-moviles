@@ -7,102 +7,40 @@ opcional: false
 
 ## Diseño Responsivo y Media Queries
 
-La idea de Media Queries es hacer consultas sobre las características del dispositivo (como el ancho de la pantalla) para aplicar estilos CSS de forma condicional.
+El **diseño responsivo** (*responsive design*) busca que un mismo sitio web se adapte y se vea bien en distintos tamaños de pantalla: celulares, tablets y computadoras de escritorio.
 
-### Documento de ejemplo
+![Animación de un diseño web adaptándose a distintos tamaños de pantalla](/img/responsive-clipart.gif)
 
-```html
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Media Queries</title>
-    <style>
-        @media screen {
-            p {
-                background-color: yellow;
-            }
-        }
+Para lograrlo partimos de tres elementos fundamentales:
 
-        @media (min-width: 320px) {
-            html {
-                background-color: cadetblue;
-            }
-        }
+1. **Etiqueta `viewport` en el `<head>`**: le indica al navegador móvil que ajuste el ancho de la página al ancho real de la pantalla del dispositivo:
+   ```html
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   ```
+2. **Breakpoints y enfoque *mobile-first***: diseñamos primero para pantallas chicas (móvil) y definimos **puntos de corte** (*breakpoints*, medidas de ancho en píxeles) a partir de los cuales el diseño se reorganiza para aprovechar pantallas más grandes.
+3. **[Media Queries (`@media`)](https://developer.mozilla.org/es/docs/Web/CSS/CSS_media_queries/Using_media_queries)**: reglas de CSS que aplican estilos solo cuando se cumple una condición (como superar cierto ancho mínimo con `min-width`):
 
-        @media (min-width: 768px) {
-            html {
-                background-color: lightsteelblue;
-            }
-        }
+```css
+/* Estilo base (móvil) */
+body {
+    background-color: cadetblue;
+}
 
-        @media print {
-            p {
-                color: blue;
-            }
-        }
-    </style>
-</head>
-<body>
-    <p class="parrafo" id="primer-parrafo">Hola Mundo</p>
-    <p id="mensaje">Probando estilos según el ancho de pantalla.</p>
-</body>
-</html>
+/* A partir de 768px de ancho (tablet / escritorio) */
+@media (min-width: 768px) {
+    body {
+        background-color: lightsteelblue;
+    }
+}
 ```
-
-## Frameworks CSS
-
-### Framework vs. Librería
-
-Un **framework** en programación es un conjunto de herramientas, bibliotecas y patrones de diseño que proporcionan una estructura de trabajo para el desarrollo de aplicaciones. Establece reglas y directrices para facilitar la creación de aplicaciones e incluye una arquitectura predefinida, componentes reutilizables y funcionalidades comunes.
-
-Por otro lado, una **librería** es un conjunto de funciones, clases y componentes que se utilizan para abordar tareas específicas. A diferencia de un framework, una librería no impone una estructura o un flujo de trabajo específico, sino que ofrece herramientas concretas.
-
-![Ilustración comparando la inversión de control entre un framework y una librería](/img/framework-librería.jpg)
-
-La principal diferencia está en la **inversión del control**: en un framework el flujo está predefinido y los desarrolladores se ajustan a esa estructura; con una librería, el desarrollador conserva el control y la invoca donde la necesita.
-
-### Ventajas y Desventajas
-
-**Ventajas**
-
-- Ahorran trabajo
-- Solucionan problemas comunes
-- (Generalmente) siguen buenas prácticas
-- Encapsulan funcionalidad compleja, ej. media queries (esto también es una desventaja)
-- Permiten compartir conocimiento entre distintos proyectos
-
-**Desventajas**
-
-- Tienen una curva de aprendizaje
-- Nos abstraemos del lenguaje de programación
-- Tenemos que adaptar nuestro código a lo que el framework quiere
-- Al encapsular funcionalidad compleja, se vuelve más difícil depurar problemas específicos
 
 ## Bootstrap
 
-[Bootstrap](https://getbootstrap.com/) es un framework de desarrollo front-end ampliamente utilizado que proporciona un conjunto de herramientas y estilos predefinidos para agilizar y facilitar la creación de sitios web responsivos con un enfoque *mobile-first*.
-
-Se basa en HTML, CSS y JavaScript, y ofrece [componentes reutilizables](/temas/3-css/3-bootstrap-componentes/), [grillas flexibles](#sistema-de-grilla-y-breakpoints) y otras funcionalidades interactivas para construir interfaces de manera rápida y consistente.
-
-### Separación entre `Contenedor` y `Contenido`
-
-Al implementar interfaces responsivas con Bootstrap, se aplica una separación clara entre **contenedores** y **contenido**:
-
-- Los *contenedores*, como las clases `container` o `col`, definen el ancho y los límites del diseño en diferentes breakpoints. Establecen cuánto espacio ocupará cada bloque según el tamaño de la pantalla.
-- El *contenido* se adapta automáticamente al tamaño disponible dentro de los contenedores, ajustando sus dimensiones para mantener una apariencia coherente en distintos dispositivos.
+Escribir y mantener todas las media queries a mano para cada pantalla lleva mucho trabajo. [Bootstrap](https://getbootstrap.com/) es un framework CSS *mobile-first* que ya trae resuelto un [sistema de grilla](#sistema-de-grilla-y-breakpoints) con breakpoints predefinidos y [componentes reutilizables](/temas/3-css/3-bootstrap-componentes/) listos para usar.
 
 ### Instalación
 
-- **Instalación por CDN**
-  - Necesita conexión a internet
-  - Depende de la disponibilidad del CDN
-- **Instalación local**
-  - Funciona sin conexión a internet
-  - Es nuestra responsabilidad mantener los archivos actualizados
-
-La instalación consiste en incluir 2 archivos en el HTML: la hoja de estilos CSS y el script JS. En la [documentación oficial](https://getbootstrap.com/docs/5.3/) hay un [ejemplo listo para arrancar](https://getbootstrap.com/docs/5.3/getting-started/introduction/#quick-start):
+Para usar Bootstrap por CDN alcanza con incluir su hoja de estilos CSS en el `<head>` y su archivo JavaScript antes de cerrar el `<body>` (ver [Quick start en la documentación oficial](https://getbootstrap.com/docs/5.3/getting-started/introduction/#quick-start)):
 
 ```html
 <!doctype html>
@@ -114,47 +52,75 @@ La instalación consiste en incluir 2 archivos en el HTML: la hoja de estilos CS
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
   </head>
   <body>
-    <h1>Hello, world!</h1>
+    <h1>Hola, mundo!</h1>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
 ```
 
-Lo importante es la inclusión de los dos archivos:
-
-```html
-<link href="bootstrap.min.css" rel="stylesheet">
-<script src="bootstrap.bundle.min.js"></script>
-```
-
 ## Sistema de Grilla y Breakpoints
 
-La grilla de Bootstrap permite estructurar el contenido mediante filas (`row`) y columnas (`col`), dividiendo el espacio horizontal en un sistema de **12 columnas**.
+La [grilla de Bootstrap](https://getbootstrap.com/docs/5.3/layout/grid/) organiza la página dividiendo el ancho disponible en **12 columnas** mediante tres niveles de estructura:
 
-![Esquema del sistema de grilla de 12 columnas de Bootstrap](/img/12-grid.png)
+1. **[Contenedor (`container`)](https://getbootstrap.com/docs/5.3/layout/containers/)**: centra la página y define sus márgenes laterales.
+2. **Fila (`row`)**: agrupa horizontalmente un conjunto de columnas (con separación ajustable mediante [gutters `g-*`](https://getbootstrap.com/docs/5.3/layout/gutters/)).
+3. **Columnas (`col-*`)**: indican cuántas de las 12 partes ocupa cada bloque. El **contenido** (textos, tarjetas, imágenes) va siempre dentro de las columnas y se adapta a su ancho.
 
-Las columnas se dividen en porciones usando clases como `col-nn`, donde `nn` representa cuántas de las 12 columnas ocupará el bloque (por ejemplo, `col-6` ocupa la mitad de la fila y `col-12` todo el ancho).
+<div class="row gy-2 text-center font-monospace small my-3">
+  <div class="col-1 py-2 bg-secondary-subtle">col-1</div>
+  <div class="col-1 py-2 bg-secondary bg-opacity-50">col-1</div>
+  <div class="col-1 py-2 bg-secondary-subtle">col-1</div>
+  <div class="col-1 py-2 bg-secondary bg-opacity-50">col-1</div>
+  <div class="col-1 py-2 bg-secondary-subtle">col-1</div>
+  <div class="col-1 py-2 bg-secondary bg-opacity-50">col-1</div>
+  <div class="col-1 py-2 bg-secondary-subtle">col-1</div>
+  <div class="col-1 py-2 bg-secondary bg-opacity-50">col-1</div>
+  <div class="col-1 py-2 bg-secondary-subtle">col-1</div>
+  <div class="col-1 py-2 bg-secondary bg-opacity-50">col-1</div>
+  <div class="col-1 py-2 bg-secondary-subtle">col-1</div>
+  <div class="col-1 py-2 bg-secondary bg-opacity-50">col-1</div>
 
-Al agregar un infijo de tamaño (`col-sm-nn`, `col-md-nn`, `col-lg-nn`) definimos comportamientos diferentes para cada resolución.
+  <div class="col-2 py-2 bg-secondary bg-opacity-50">col-2</div>
+  <div class="col-2 py-2 bg-secondary-subtle">col-2</div>
+  <div class="col-2 py-2 bg-secondary bg-opacity-50">col-2</div>
+  <div class="col-2 py-2 bg-secondary-subtle">col-2</div>
+  <div class="col-2 py-2 bg-secondary bg-opacity-50">col-2</div>
+  <div class="col-2 py-2 bg-secondary-subtle">col-2</div>
 
-> **Nota:** Existe la clase `col` automática sin número, pero en este curso preferimos ser siempre explícitos con el tamaño para tener un mejor control del diseño en cada pantalla.
+  <div class="col-3 py-2 bg-secondary-subtle">col-3</div>
+  <div class="col-3 py-2 bg-secondary bg-opacity-50">col-3</div>
+  <div class="col-3 py-2 bg-secondary-subtle">col-3</div>
+  <div class="col-3 py-2 bg-secondary bg-opacity-50">col-3</div>
 
-### Breakpoints y Responsividad
+  <div class="col-4 py-2 bg-secondary bg-opacity-50">col-4</div>
+  <div class="col-4 py-2 bg-secondary-subtle">col-4</div>
+  <div class="col-4 py-2 bg-secondary bg-opacity-50">col-4</div>
 
-La responsividad permite que el diseño se adapte a los distintos tamaños de pantalla entre celulares, tablets y computadoras.
+  <div class="col-6 py-2 bg-secondary-subtle">col-6</div>
+  <div class="col-6 py-2 bg-secondary bg-opacity-50">col-6</div>
 
-![Animación de un diseño web adaptándose a distintos tamaños de pantalla](/img/responsive-clipart.gif)
+  <div class="col-4 py-2 bg-secondary bg-opacity-50">col-4</div>
+  <div class="col-8 py-2 bg-secondary-subtle">col-8</div>
 
-Los breakpoints son medidas predefinidas a partir de las cuales cambian las reglas de diseño:
+  <div class="col-12 py-2 bg-secondary-subtle">col-12</div>
+</div>
+
+Por ejemplo, `col-12` ocupa todo el ancho de la fila (12/12), `col-6` ocupa la mitad (6/12) y `col-4` ocupa un tercio (4/12).
+
+> **Nota:** Existe la clase `col` automática sin número, pero en este curso preferimos ser siempre explícitos con el tamaño para tener control claro del diseño en cada pantalla.
+
+### Breakpoints de Bootstrap
+
+Al agregar un infijo de tamaño (`col-sm-nn`, `col-md-nn`, `col-lg-nn`) indicamos cuántas columnas ocupa un bloque **a partir de ese [breakpoint](https://getbootstrap.com/docs/5.3/layout/breakpoints/)**:
 
 | Breakpoint | Infijo | Dimensión |
 |---|---|---|
-Extra small | Ninguno | <576px
-Small | `sm` | ≥576px
-Medium | `md` | ≥768px
-Large | `lg` | ≥992px
-Extra large | `xl` | ≥1200px
-Extra extra large | `xxl` | ≥1400px
+| Extra small | *(ninguno)* | <576px |
+| Small | `sm` | ≥576px |
+| Medium | `md` | ≥768px |
+| Large | `lg` | ≥992px |
+| Extra large | `xl` | ≥1200px |
+| Extra extra large | `xxl` | ≥1400px |
 {.table}
 
 ```goat
@@ -168,11 +134,37 @@ XS ---------------------------------------------------->
  +-------+-------+-------+-------+-------+--------------
 ```
 
-Los breakpoints más grandes se van apilando desde el tamaño móvil hacia arriba (*mobile-first*), pisando a los anteriores.
+Como Bootstrap es *mobile-first*, cada breakpoint aplica **hacia arriba** hasta que otro mayor lo pise.
 
-### Ejemplo: Botón Responsivo
+### Ejemplo: Grilla Responsiva
 
-Ejemplo para mostrar un botón distinto según el tamaño de la pantalla:
+Combinando varias clases `col-*` en un mismo elemento logramos que la cantidad de columnas por fila cambie automáticamente según la pantalla:
+
+```html
+<div class="container">
+  <div class="row g-3">
+    <!-- 1 por fila en móvil (12), 2 en tablet (6) y 3 en escritorio (4) -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="p-3 bg-light border">Bloque 1</div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="p-3 bg-light border">Bloque 2</div>
+    </div>
+    <div class="col-12 col-md-12 col-lg-4">
+      <div class="p-3 bg-light border">Bloque 3</div>
+    </div>
+  </div>
+</div>
+```
+
+---
+
+## Detalles adicionales
+
+<details>
+    <summary>Mostrar u ocultar elementos según el tamaño de pantalla (<code>d-none</code>)</summary>
+
+Las utilidades de [Display (`d-*`)](https://getbootstrap.com/docs/5.3/utilities/display/) también aceptan infijos de breakpoint (`d-sm-block`, `d-md-none`, etc.). Por ejemplo, para mostrar un botón en pantallas grandes y uno más corto en celulares:
 
 ```html
 <button type="button" class="btn btn-primary d-none d-sm-block">
@@ -184,14 +176,36 @@ Ejemplo para mostrar un botón distinto según el tamaño de la pantalla:
 </button>
 ```
 
----
+</details>
 
-## Detalles adicionales
+<details>
+    <summary>Instalación por CDN vs. Instalación local</summary>
+
+Existen dos formas de incluir los archivos `bootstrap.min.css` y `bootstrap.bundle.min.js`:
+
+- **Por CDN** (la que usamos en los trabajos prácticos): carga los archivos desde un servidor externo. No requiere descargar nada, pero necesita conexión a internet.
+- **Instalación local**: consiste en descargar ambos archivos a la carpeta del proyecto y enlazarlos con rutas relativas (`<link href="bootstrap.min.css" rel="stylesheet">`). Funciona sin conexión a internet, pero requiere actualizar los archivos manualmente.
+
+</details>
+
+<details>
+    <summary>Framework vs. Librería (ventajas y desventajas)</summary>
+
+Un **framework** proporciona una estructura de trabajo con reglas, convenciones y componentes predefinidos, mientras que una **librería** ofrece funciones o herramientas puntuales sin imponer una estructura general.
+
+![Ilustración comparando la inversión de control entre un framework y una librería](/img/framework-librería.jpg)
+
+La diferencia principal es la **inversión de control**: con una librería nuestro código tiene el control y la llama cuando la necesita; con un framework adaptamos nuestro código a la estructura que el framework define.
+
+- **Ventajas de usar un framework CSS**: ahorra trabajo, resuelve problemas comunes (como las media queries), aplica buenas prácticas y facilita trabajar en equipo con reglas conocidas.
+- **Desventajas**: tiene una curva de aprendizaje, abstrae detalles del lenguaje base y puede ser más difícil depurar cuando algo no se comporta como esperamos.
+
+</details>
 
 <details>
     <summary>Compatibilidad de navegadores y otras media queries</summary>
 
-Además del ancho de pantalla (`min-width` / `max-width`), existen media queries para detectar el medio de salida (`print` vs. `screen`), la orientación (`orientation: landscape`), preferencias del usuario (`prefers-color-scheme`) o capacidades del puntero (`hover: none`).
+Además del ancho de pantalla (`min-width` / `max-width`), existen media queries para detectar el medio de salida (`@media print` para impresión vs. `screen`), la orientación (`orientation: landscape`), preferencias del usuario (`prefers-color-scheme`) o capacidades del puntero (`hover: none`).
 
 Al usar características modernas de CSS conviene revisar la tabla de compatibilidad con navegadores (por ejemplo, en [la documentación de `@media` en MDN](https://developer.mozilla.org/es/docs/Web/CSS/@media#compatibilidad_con_navegadores)):
 

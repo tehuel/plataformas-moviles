@@ -10,8 +10,8 @@ weight: 30
   - Selectores básicos, combinados y pseudoclases
   - Cascada y noción práctica de especificidad
 - **Diseño Responsivo y Grilla de Bootstrap**
-  - Media queries y breakpoints
-  - Frameworks vs. librerías
-  - Bootstrap: instalación, contenedor vs. contenido y grilla de 12 columnas
+  - Diseño responsivo, breakpoints y media queries
+  - Instalación de Bootstrap
+  - Sistema de grilla de 12 columnas (`container`, `row`, `col-*`)
 - **Componentes de Bootstrap**
-  - Cards, botones, carrusel y colores semánticos
+  - Colores semánticos, botones, cards, navbar, formularios, alertas/spinners y utilidades básicas
