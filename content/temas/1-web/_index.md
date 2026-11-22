@@ -15,3 +15,5 @@ weight: 10
   - Git vs. GitHub
   - Repositorio de entregas
   - Publicación con GitHub Pages
+- **Herramientas de Desarrollo (DevTools)** *(fundamento transversal)*
+  - Inspección de elementos, vista móvil, consola y red
