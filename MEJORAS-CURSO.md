@@ -59,9 +59,9 @@ Revisión de temas, enfoque y consistencia con foco en cubrir **lo mínimo neces
 
 ## Prioridad 3 — Opcionales y mantenimiento
 
-- [ ] **11. Sumar `localStorage` como detalle adicional**
-  - **Archivos:** `content/temas/6-api/2-json.md` o `content/temas/7-integrador/_index.md`
-  - **Detalle:** Un `<details>` corto mostrando `localStorage.setItem` / `getItem` combinado con `JSON.stringify` / `JSON.parse`, útil para grupos del Integrador que quieran guardar favoritos o historial sin backend.
+- [x] **11. Sumar `localStorage` como detalle adicional**
+  - **Archivos:** `content/temas/7-integrador/guia-localstorage.md`, `content/temas/7-integrador/guia-query-params.md`, `content/temas/7-integrador/_index.md`
+  - **Detalle:** Se agregaron guías dedicadas de `localStorage` y de Query Params (`URLSearchParams`) como recursos de apoyo en Unidad 7.
 
 - [ ] **12. Afinar preguntas del diagnóstico inicial**
   - **Archivo:** `content/temas/1-web/actividad-diagnostico.md`
