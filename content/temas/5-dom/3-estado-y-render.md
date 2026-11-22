@@ -15,10 +15,13 @@ La estrategia se organiza en tres partes bien diferenciadas:
 2. **Función de render**: una función recorre ese estado, limpia el contenedor del DOM y vuelve a dibujar los elementos HTML actualizados.
 3. **Eventos**: cada acción del usuario **modifica el estado** en memoria y vuelve a llamar a la función de render.
 
-```text
-Estado (datos en JS) ──► render() ──► DOM (lo que ve el usuario)
-         ▲                                       │
-         └────────── Evento (click / submit) ────┘
+```goat
+.----------------------.      .------------.      .-----------------------------.
+| Estado (datos en JS) |----->|  render()  |----->| DOM (lo que ve el usuario)  |
+'----------------------'      '------------'      '-----------------------------'
+           ^                                                     |
+           |                                                     |
+           '-------------- Evento (click, submit) ---------------'
 ```
 
 ## Eventos en Elementos Dinámicos
