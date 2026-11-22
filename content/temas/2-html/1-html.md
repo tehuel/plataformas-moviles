@@ -5,66 +5,113 @@ tipo: "apunte"
 opcional: false
 ---
 
-HTML, que significa "Lenguaje de Marcado de Hipertexto" (en inglés *Hypertext Markup Language*), es un estándar fundamental para la creación de páginas web.
+HTML, que significa "Lenguaje de Marcado de Hipertexto" (en inglés *Hypertext Markup Language*), es el estándar fundamental para definir el contenido y la estructura de una página web.
 
-HTML proporciona una estructura para la creación de documentos web y se utiliza para describir y definir el contenido de una página web, como texto, imágenes, enlaces, formularios, tablas, entre otros elementos. La esencia de HTML es el "marcado" de elementos mediante etiquetas, que son códigos encerrados entre corchetes angulares (`<>`). Cada etiqueta representa un tipo de contenido o estructura y puede contener atributos que proporcionan información adicional sobre el elemento.
+La esencia de HTML es el "marcado" de elementos mediante **etiquetas** encerradas entre corchetes angulares (`<>`). Cada etiqueta representa un tipo de contenido o estructura y puede contener **atributos** que aportan información adicional.
 
 ## Estructura del Documento
 
 La estructura básica de un documento HTML se compone de las siguientes etiquetas:
 
-- `<!DOCTYPE html>`: Define la versión de HTML que se está utilizando. En este caso, se usa HTML5.
-- `<html>`: Representa la raíz de un documento HTML. El resto de elementos descienden de este elemento.
-- `<head>`: Provee información general (metadatos) acerca del documento, incluyendo su título y enlaces a scripts y hojas de estilos. El usuario no puede interactuar con los elementos dentro de esta etiqueta.
-- `<body>`: Representa el contenido de un documento HTML. Contiene textos, enlaces, imágenes, etc.
+- `<!DOCTYPE html>`: Indica al navegador que el documento usa HTML5.
+- `<html>`: Representa la raíz del documento HTML. Todo el resto desciende de este elemento.
+- `<head>`: Provee metadatos del documento (título de la pestaña, codificación, enlaces a hojas de estilo o scripts). No se muestra como contenido visible.
+- `<body>`: Contiene todo el contenido visible e interactivo de la página.
 
 ```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Título del sitio</title>
-    <!--Aquí suele haber enlaces a elementos externos-->
+    <!-- Aquí suele haber enlaces a hojas de estilo o scripts -->
 </head>
 <body>
-    <!--Aquí se incluye el contenido de la página-->
+    <!-- Aquí se incluye el contenido de la página -->
 </body>
 </html>
 ```
 
-> En el ejemplo se puede observar que las etiquetas se *cierran* escribiendo `</etiqueta>`
+> En el ejemplo se puede observar que las etiquetas se *cierran* escribiendo `</etiqueta>`.
 
-## Etiqueta
+## Etiqueta y Atributos
 
-Detalle de cada uno de los componentes de una etiqueta HTML.
+Detalle de cada uno de los componentes de una etiqueta HTML:
 
 ![Anatomía de una etiqueta HTML: etiqueta de apertura, contenido y etiqueta de cierre](/img/etiqueta-html.png)
 
-## Elementos del "body"
+Los **atributos** se escriben dentro de la etiqueta de apertura como pares `nombre="valor"` y agregan información específica al elemento:
 
-Dentro de la etiqueta `<body>` se puede incluir el contenido del documento, mediante diferentes etiquetas. Algunos de ellos son:
+- `id`: Identificador único del elemento en el documento.
+- `class`: Uno o más nombres de clase para agrupar elementos (muy usado en CSS y JS).
+- `lang`: Idioma del contenido.
+- `src`: Ruta o URL de origen de un recurso (por ejemplo, en `<img>`).
+- `alt`: Texto alternativo descriptivo para una imagen (`<img>`).
+- `href`: Ruta o URL destino de un enlace (`<a>`).
 
-- `<h1>`, `<h2>` ... `<h6>`: Representan títulos. Se ordenan del más importante (`h1`) al menos importante (`h6`).
-- `<p>`: Etiqueta de párrafo.
-- `<div>`: Significa "división" y funciona para seccionar o agrupar contenido.
-- `<span>`: Sirve para aplicar estilo al texto o agrupar elementos en línea.
-- `<a>`: Permite agregar un vínculo o enlace.
-- `<img>`: Permite agregar imágenes.
-- `<form>`: Agrega un formulario.
-- `<label>`: Se utiliza para asociar un texto descriptivo con un elemento de formulario.
-- `<input>`: Crea un espacio para recibir datos del usuario.
+## Jerarquía en Árbol
 
-[Documentación de Referencia de Elementos HTML](https://developer.mozilla.org/es/docs/Web/HTML/Element)
+Las etiquetas HTML se **anidan** unas dentro de otras formando una **estructura de árbol**. Cada elemento tiene una relación de parentesco con los demás:
 
-## Atributos
+- **Raíz:** `<html>` es el nodo superior del que desciende todo el documento.
+- **Padre e hijo:** un elemento que contiene directamente a otro es su *padre*, y el contenido es su *hijo* (por ejemplo, `<body>` es padre de `<main>`, y `<main>` es padre de `<h1>` y `<p>`).
+- **Hermanos:** elementos que comparten el mismo padre (por ejemplo, `<h1>` y `<p>` dentro del mismo `<main>`).
 
-Los atributos proporcionan información adicional sobre los elementos y les permiten tener características específicas. Estos se definen dentro de la etiqueta de apertura mediante un nombre y su valor.
-Algunos ejemplos son:
+```text
+html
+├── head
+│   └── title
+└── body
+    ├── header
+    │   └── h1
+    └── main
+        ├── p
+        └── img
+```
 
-- **id**: Define un identificador único para el elemento
-- **lang**: Define el idioma del contenido
-- **src**: Especifica la fuente de la imagen, para una etiqueta `<img>`
-- **alt**: Proporciona un texto alternativo para una imagen, para una etiqueta `<img>`
-- **href**: Especifica la URL destino de un enlace, para una etiqueta `<a>`
+Entender el HTML como un árbol es clave para el resto del curso: los selectores de CSS recorren estas relaciones de parentesco en [Unidad 3](/temas/3-css/), y JavaScript manipula este mismo árbol a través del DOM en [Unidad 5](/temas/5-dom/1-dom-y-eventos/).
+
+## Familias de Etiquetas
+
+Dentro del `<body>` conviene pensar las etiquetas agrupadas según el rol que cumplen en el documento:
+
+### 1. Estructura y secciones (HTML semántico)
+Organizan las grandes zonas de la página comunicando su significado al navegador, a lectores de pantalla y a buscadores, en lugar de usar solo contenedores genéricos:
+
+- `<header>`: Cabecera del documento o de una sección.
+- `<nav>`: Bloque principal de enlaces de navegación.
+- `<main>`: Contenido principal y único del documento.
+- `<section>`: Sección temática dentro del documento.
+- `<article>`: Contenido independiente y autocontenido (una noticia, una publicación).
+- `<aside>`: Contenido complementario o secundario.
+- `<footer>`: Pie de página o de sección.
+- `<div>` y `<span>`: Contenedores **genéricos** (sin significado semántico; en bloque y en línea respectivamente). Se usan cuando ninguna etiqueta semántica aplica.
+
+![Comparación entre estructura con etiquetas HTML semánticas y estructura solo con div](/img/semantica.png "HTML semántico / HTML no semántico")
+
+### 2. Texto y encabezados
+- `<h1>` a `<h6>`: Encabezados ordenados por jerarquía de importancia (`<h1>` es el título principal).
+- `<p>`: Párrafo de texto.
+- `<strong>` y `<em>`: Énfasis fuerte (importancia) y énfasis suave en el texto.
+
+### 3. Listas
+- `<ul>`: Lista desordenada (con viñetas).
+- `<ol>`: Lista ordenada (numerada).
+- `<li>`: Cada ítem dentro de una lista (`<ul>` u `<ol>`).
+
+### 4. Enlaces y multimedia
+- `<a>`: Enlace o hipervínculo hacia otra página, sección o archivo (`href`).
+- `<img>`: Imagen (`src` y `alt`).
+- `<figure>` y `<figcaption>`: Agrupa una imagen o recurso ilustrativo junto con su epígrafe.
+
+### 5. Formularios e interacción
+- `<form>`: Contenedor de un formulario.
+- `<label>`: Etiqueta descriptiva asociada a un control de formulario.
+- `<input>`: Campo para recibir datos del usuario (`text`, `email`, `number`, `checkbox`, etc.).
+- `<button>`: Botón interactivo.
+
+Para consultar todas las etiquetas disponibles: [Documentación de Referencia de Elementos HTML (MDN)](https://developer.mozilla.org/es/docs/Web/HTML/Element).
 
 ### Sitio web de ejemplo
 
@@ -77,30 +124,46 @@ Algunos ejemplos son:
     <title>Título del sitio</title>
 </head>
 <body>
-    <h1>Este es un sitio web</h1>
-    <p>Lo escribí yo usando HTML</p>
-    <div>
-      <img src="https://i.pinimg.com/736x/ce/27/da/ce27daa6646f005c7cfb8cfe88ba7f27.jpg" alt="html"/>
-      <p>Para recordar que <i>HTML</i> <b>no es un lenguaje de programación</b></p>
-    </div>
+    <header>
+        <h1>Este es un sitio web</h1>
+    </header>
+    <main>
+        <p>Lo escribí yo usando HTML.</p>
+        <figure>
+            <img src="https://i.pinimg.com/736x/ce/27/da/ce27daa6646f005c7cfb8cfe88ba7f27.jpg" alt="Ilustración sobre HTML">
+            <figcaption>Para recordar que <em>HTML</em> <strong>no es un lenguaje de programación</strong>.</figcaption>
+        </figure>
+    </main>
 </body>
 </html>
 ```
 
-## Semántica del Código
+## Accesibilidad Básica
 
-En HTML, la semántica define el significado y la estructura del contenido. El uso de etiquetas semánticas en lugar de elementos genéricos como `<div>` mejora la organización del código, facilita su comprensión y puede aportar beneficios en accesibilidad y <abbr title="Search Engine Optimization">SEO</abbr>.
+La accesibilidad web busca que los sitios y aplicaciones puedan ser usados por todas las personas, incluidas aquellas que utilizan lectores de pantalla o navegan únicamente con teclado.
 
-Dentro de las etiquetas HTML semánticas podemos incluir:
+Al escribir HTML incorporamos criterios básicos desde la base:
 
-- `<header>`: Cabecera de un documento o sección.
-- `<nav>`: Enlaces de navegación.
-- `<article>`: Contenido independiente, como un artículo de blog.
-- `<section>`: Sección dentro de un documento.
-- `<aside>`: Contenido relacionado o secundario.
-- `<footer>`: Pie de página o de sección.
-- `<main>`: Contenido principal del documento.
-- `<figure>` y `<figcaption>`: Agrupa contenido ilustrativo, como imágenes o gráficos, generalmente acompañado de una descripción.
+- **Jerarquía de encabezados:** usar un único `<h1>` principal y respetar el orden lógico (`<h2>`, `<h3>`, etc.) sin saltar niveles solo por tamaño visual.
+- **Etiquetas semánticas:** usar `<main>`, `<header>`, `<nav>`, `<footer>` y `<button>` en lugar de abusar de `<div>` o `<span>` interactivos.
+- **Texto alternativo en imágenes (`alt`):** describir qué muestra o comunica cada `<img>` relevante (y usar `alt=""` si es puramente decorativa).
+- **Formularios etiquetados:** asociar siempre cada control (`<input>`, `<select>`) con su `<label for="...">` correspondiente.
+- **Enlaces y botones descriptivos:** evitar textos genéricos como "clic acá" y preferir textos que indiquen qué hace o adónde lleva el enlace.
+- **Navegación por teclado y contraste:** asegurarse de que las acciones se puedan recorrer con `Tab` y que el texto sea legible frente al fondo.
+
+Referencias:
+- [Accesibilidad en MDN](https://developer.mozilla.org/es/docs/Web/Accessibility)
+- [Pautas de Accesibilidad para el Contenido Web (WCAG) - W3C](https://www.w3.org/WAI/standards-guidelines/wcag/es)
+
+---
+
+## Detalles adicionales
+
+<details>
+    <summary>Otras etiquetas semánticas de texto y metadatos</summary>
+
+Además de las familias principales, HTML incluye etiquetas más específicas para marcar tipos particulares de texto:
+
 - `<mark>`: Resalta texto dentro del contenido.
 - `<time>`: Representa una fecha u hora, útil para eventos o publicaciones.
 - `<address>`: Define información de contacto, como direcciones físicas o electrónicas.
@@ -108,23 +171,6 @@ Dentro de las etiquetas HTML semánticas podemos incluir:
 - `<code>`: Representa fragmentos de código fuente en un documento.
 - `<kbd>`: Indica entradas de teclado o comandos del usuario.
 - `<samp>`: Representa la salida de un programa o sistema.
-- `<abbr>`: Define abreviaciones o acrónimos, permitiendo mostrar su significado completo al pasar el cursor sobre ellos.
+- `<abbr>`: Define abreviaciones o acrónimos, permitiendo mostrar su significado completo en el atributo `title`.
 
-![Comparación entre estructura con etiquetas HTML semánticas y estructura solo con div](/img/semantica.png "HTML semántico / HTML no semántico")
-
-## Accesibilidad Básica
-
-La accesibilidad web se refiere a la práctica de diseñar y desarrollar sitios y aplicaciones web de manera que sean accesibles y utilizables por todas las personas, incluidas aquellas con discapacidades o que utilizan tecnologías de asistencia (como lectores de pantalla o navegación únicamente por teclado).
-
-Al escribir HTML, incorporamos criterios básicos de accesibilidad desde la base:
-
-- **Jerarquía de encabezados**: usar un único `<h1>` principal y respetar el orden lógico (`<h2>`, `<h3>`, etc.) sin saltar niveles solo por tamaño visual.
-- **Etiquetas semánticas**: usar `<main>`, `<header>`, `<nav>`, `<footer>` y `<button>` en lugar de abusar de `<div>` o `<span>` interactivos.
-- **Texto alternativo en imágenes (`alt`)**: describir qué muestra o comunica cada `<img>` relevante (y usar `alt=""` si es puramente decorativa).
-- **Formularios etiquetados**: asociar siempre cada control (`<input>`, `<select>`) con su `<label for="...">` correspondiente.
-- **Enlaces y botones descriptivos**: evitar textos genéricos como "clic acá" y preferir textos que indiquen qué hace o adónde lleva el enlace.
-- **Navegación por teclado y contraste**: asegurarse de que las acciones se puedan recorrer con `Tab` y que el texto sea legible frente al fondo.
-
-Referencias:
-- [Accesibilidad en MDN](https://developer.mozilla.org/es/docs/Web/Accessibility)
-- [Pautas de Accesibilidad para el Contenido Web (WCAG) - W3C](https://www.w3.org/WAI/standards-guidelines/wcag/es)
+</details>
