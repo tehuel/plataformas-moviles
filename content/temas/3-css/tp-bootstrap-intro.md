@@ -1,6 +1,6 @@
 ---
 title: "Primeros pasos con Bootstrap"
-weight: 38
+weight: 22
 tipo: "tp"
 opcional: true
 ---
