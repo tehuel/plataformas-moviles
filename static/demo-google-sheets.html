@@ -21,7 +21,6 @@
       id="filtroPlanetas" 
       class="form-control mb-3" 
       placeholder="Filtrar planetas por nombre..." 
-      oninput="filtrarPlanetas()" 
       disabled
     >
 
@@ -104,6 +103,8 @@
         }
       });
     }
+
+    document.querySelector('#filtroPlanetas').addEventListener('input', filtrarPlanetas);
 
     document.addEventListener("DOMContentLoaded", async (event) => {
       const infoTodosLosPlanetas = await obtenerPlanetas();
