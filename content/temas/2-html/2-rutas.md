@@ -56,7 +56,7 @@ Desde `mi-repositorio/tp-html/index.html`:
 
 ## Errores frecuentes al publicar en GitHub Pages
 
-- **Rutas locales de tu computadora:** nunca usar rutas como `C:\Users\...\foto.png` o `/home/.../foto.png`. Esos archivos solo existen en tu máquina y se rompen al abrir el sitio en otro dispositivo.
+- **Rutas locales de la computadora:** nunca usar rutas como `C:\Users\...\foto.png` o `/home/.../foto.png`. Esos archivos solo existen en nuestra máquina y se rompen al abrir el sitio en otro dispositivo.
 - **Mayúsculas y minúsculas:** Windows no distingue entre `Foto.PNG` y `foto.png`, pero los servidores web (incluido GitHub Pages) **sí distinguen**. Conviene usar siempre nombres en minúscula y sin espacios.
 - **Barra inicial `/` en rutas de proyecto:** escribir `/img/foto.png` busca desde la raíz del dominio (`https://usuario.github.io/img/foto.png`), omitiendo el nombre del repositorio (`/mi-repositorio/`). Usar rutas relativas sin barra inicial (`img/foto.png` o `../img/foto.png`) evita este problema.
 

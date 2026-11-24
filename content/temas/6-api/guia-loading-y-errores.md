@@ -104,7 +104,7 @@ async function cargarRecurso(url) {
 
 ## 3. Demo interactiva
 
-Podés probar el patrón completo en funcionamiento (e inspeccionar el código fuente con `Ctrl + U` o desde DevTools):
+Podemos probar el patrón completo en funcionamiento (e inspeccionar el código fuente con `Ctrl + U` o desde DevTools):
 
 [Ver demo: Fetch con estados loading y error](/demo-loading-errores.html)
 

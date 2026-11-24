@@ -76,7 +76,7 @@ document.querySelector("#btnCargar").addEventListener("click", async () => {
 
 ## Demo interactiva
 
-Podés probar el ejemplo completo en funcionamiento (e inspeccionar el HTML completo con `Ctrl + U`):
+Podemos probar el ejemplo completo en funcionamiento (e inspeccionar el HTML completo con `Ctrl + U`):
 
 [Ver demo: Conexión con API (Lorem Picsum)](/demo-picsum.html)
 

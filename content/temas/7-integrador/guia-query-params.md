@@ -81,7 +81,7 @@ Una ventaja extra de usar query params es que la URL queda **compartible** y fun
 <details>
     <summary>Convertir todos los parámetros a un objeto con <code>Object.fromEntries()</code></summary>
 
-Si necesitás trabajar con todos los parámetros juntos como un objeto común de JavaScript:
+Si necesitamos trabajar con todos los parámetros juntos como un objeto común de JavaScript:
 
 ```js
 // URL: ?nombre=Juan&edad=25

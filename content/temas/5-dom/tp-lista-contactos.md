@@ -63,7 +63,7 @@ Construir una lista de contactos, ordenada alfabéticamente, y agregar funcional
          * esta función se va a llamar cuando el usuario envía el formulario con el nuevo contacto para agregar.
          */
         function agregarContacto(nombre, apellido) {
-            // su implementación
+            // Implementación pendiente
         }
 
         /**
@@ -71,7 +71,7 @@ Construir una lista de contactos, ordenada alfabéticamente, y agregar funcional
          * esta función se encarga de mostrar en el DOM la lista de todos los contactos guardados en la variable global contactos.
          */
         function mostrarListado() {
-            // su implementación
+            // Implementación pendiente
         }
 
         function handlerFormulario(e) {

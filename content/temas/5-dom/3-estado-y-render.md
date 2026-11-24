@@ -94,7 +94,7 @@ De esta forma, al desactivar el filtro, todos los datos originales siguen intact
 
 ## Demo interactiva
 
-Podés ver este patrón completo en funcionamiento (agregar, completar, eliminar y filtrar tareas usando Bootstrap) y revisar su código fuente desde DevTools:
+Podemos ver este patrón completo en funcionamiento (agregar, completar, eliminar y filtrar tareas usando Bootstrap) y revisar su código fuente desde DevTools:
 
 [Ver demo: Lista de Tareas](/demo-tareas.html)
 

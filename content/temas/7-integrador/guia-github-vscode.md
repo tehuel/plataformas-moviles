@@ -31,11 +31,11 @@ Todo el flujo básico se maneja desde el panel **Control de Código Fuente** (*S
 '--------'     '--------'     '-----------'     '--------'     '-------------'
 ```
 
-1. **Antes de empezar a programar (`Pull`)**: hacer clic en el menú `...` del panel de Control de Código Fuente → **Pull** (o en el ícono de sincronizar en la barra inferior) para traer lo último que subieron tus compañeros.
+1. **Antes de empezar a programar (`Pull`)**: hacer clic en el menú `...` del panel de Control de Código Fuente → **Pull** (o en el ícono de sincronizar en la barra inferior) para traer lo último que subió el resto del equipo.
 2. **Editar y probar**: trabajar normalmente sobre los archivos del proyecto. En el panel irán apareciendo los archivos modificados.
 3. **Preparar los cambios (*Stage*)**: pasar el mouse sobre cada archivo modificado y hacer clic en **`+`** para incluirlo en el próximo commit.
 4. **Guardar un punto en el historial (*Commit*)**: escribir un mensaje breve y descriptivo (por ejemplo, `"Agregar buscador por nombre"`) y presionar **Commit**.
-5. **Subir a GitHub (`Sync Changes` / `Push`)**: presionar el botón **Sync Changes** para enviar tus commits al repositorio remoto y recibir cambios nuevos si hubiera.
+5. **Subir a GitHub (`Sync Changes` / `Push`)**: presionar el botón **Sync Changes** para enviar nuestros commits al repositorio remoto y recibir cambios nuevos si hubiera.
 
 ## 3. Reglas mínimas para no pisarse en equipo
 
@@ -51,11 +51,11 @@ Todo el flujo básico se maneja desde el panel **Control de Código Fuente** (*S
 <details>
     <summary>Configurar nombre y correo de Git la primera vez</summary>
 
-Si es la primera vez que usás Git en esa computadora, VS Code puede pedirte configurar tu nombre y correo para firmar los commits. Se hace una sola vez desde la terminal integrada de VS Code (`` Ctrl + ` ``):
+Si es la primera vez que usamos Git en esa computadora, VS Code puede pedir configurar nombre y correo para firmar los commits. Se hace una sola vez desde la terminal integrada de VS Code (`` Ctrl + ` ``):
 
 ```bash
-git config --global user.name "Tu Nombre"
-git config --global user.email "tu-email@ejemplo.com"
+git config --global user.name "Nombre Apellido"
+git config --global user.email "email@ejemplo.com"
 ```
 
 </details>
@@ -63,10 +63,10 @@ git config --global user.email "tu-email@ejemplo.com"
 <details>
     <summary>¿Qué hacer si aparece un conflicto al sincronizar?</summary>
 
-Un **conflicto** (*merge conflict*) ocurre cuando dos integrantes editaron las **mismas líneas** del mismo archivo. No es un error grave: Git simplemente te pide decidir qué versión conservar.
+Un **conflicto** (*merge conflict*) ocurre cuando dos integrantes editaron las **mismas líneas** del mismo archivo. No es un error grave: Git simplemente pide decidir qué versión conservar.
 
-1. VS Code resalta el archivo en rojo y marca ambos bloques de código (`Current Change` = tu versión, `Incoming Change` = la versión de GitHub).
-2. Sobre el bloque marcado aparecen botones para elegir: **Accept Current**, **Accept Incoming**, **Accept Both**, o podés editar el resultado manualmente.
+1. VS Code resalta el archivo en rojo y marca ambos bloques de código (`Current Change` = nuestra versión local, `Incoming Change` = la versión de GitHub).
+2. Sobre el bloque marcado aparecen botones para elegir: **Accept Current**, **Accept Incoming**, **Accept Both**, o podemos editar el resultado manualmente.
 3. Guardar el archivo, marcarlo con **`+`** (*Stage*), hacer **Commit** y luego **Sync Changes**.
 
 </details>

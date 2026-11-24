@@ -56,7 +56,7 @@ Construir una lista de compras donde se puedan agregar productos dinámicamente 
          * esta función se va a llamar cuando el usuario envía el formulario con el nombre del producto para agregar.
          */
         function agregarProducto(nombreProducto) {
-            // su implementación
+            // Implementación pendiente
         }
 
         function handlerFormulario(evento) {
