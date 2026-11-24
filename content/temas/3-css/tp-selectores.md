@@ -9,13 +9,13 @@ opcional: false
 
 Aplicar estilos básicos a un documento HTML utilizando selectores CSS.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Crear un archivo HTML en la ruta `tp-selectores/index.html`, con el contenido del HTML inicial.
 - Agregar estilos CSS al documento HTML (usando un archivo `.css` externo o una etiqueta `<style>` dentro del documento).
 - Subir todo al repositorio de entregas en GitHub.
 
-### HTML Inicial
+### HTML inicial
 
 ```html
 <!DOCTYPE html>
@@ -79,7 +79,7 @@ Dentro de CSS, implementar las definiciones para aplicar los siguientes estilos:
 9. Hacer que el título principal cambie de color cuando se pasa el puntero por encima a `#ff0`.
 10. Hacer que los links visitados cambien a color `gray`.
 
-## Bonus Track
+## Bonus track
 
 11. Agregar `margin-left` al segundo listado de películas.
 12. Agregar `margin-top` al último elemento del tercer listado de películas.

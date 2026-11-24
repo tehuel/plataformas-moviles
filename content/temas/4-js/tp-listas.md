@@ -1,5 +1,5 @@
 ---
-title: "Listas en JavaScript"
+title: "Listas"
 weight: 25
 tipo: "tp"
 opcional: false
@@ -9,11 +9,11 @@ opcional: false
 
 Definir funciones para el manejo de listas (arrays) dentro del lenguaje JavaScript.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Subir todos los archivos a un directorio `tp-listas/` en el repositorio de entregas en GitHub. Deberían quedar los 2 archivos (`index.html`, `listas.js`) dentro del mismo directorio.
 
-### Código Inicial
+### Código inicial
 
 Archivo `index.html`:
 
@@ -307,6 +307,6 @@ console.log("enumerarLista(): ", enumerarLista(["Han", "Leia", "Luke", "Yoda"]))
 
 - No modificar el código HTML provisto.
 
-## Bonus Track
+## Bonus track
 
 - (Opcional) Está permitido agregar casos de pruebas nuevos, además de los casos ya incluidos.

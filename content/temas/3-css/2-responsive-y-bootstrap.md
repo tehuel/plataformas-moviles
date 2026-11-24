@@ -1,5 +1,5 @@
 ---
-title: "3.2: Diseño Responsivo y Grilla de Bootstrap"
+title: "3.2: Diseño responsivo y grilla de Bootstrap"
 weight: 20
 tipo: "apunte"
 opcional: false
@@ -7,7 +7,7 @@ opcional: false
 
 Una misma página web se abre en celulares, tablets y monitores grandes. En lugar de diseñar un sitio distinto para cada dispositivo, adaptamos la disposición del contenido según el ancho disponible.
 
-## Diseño Responsivo y Media Queries
+## Diseño responsivo y media queries
 
 El **diseño responsivo** (*responsive design*) busca que un mismo sitio web se adapte y se vea bien en distintos tamaños de pantalla: celulares, tablets y computadoras de escritorio.
 
@@ -60,7 +60,7 @@ Para usar Bootstrap por CDN alcanza con incluir su hoja de estilos CSS en el `<h
 </html>
 ```
 
-## Sistema de Grilla y Breakpoints
+## Sistema de grilla y breakpoints
 
 La [grilla de Bootstrap](https://getbootstrap.com/docs/5.3/layout/grid/) organiza la página dividiendo el ancho disponible en **12 columnas** mediante tres niveles de estructura:
 

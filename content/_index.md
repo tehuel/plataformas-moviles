@@ -1,6 +1,6 @@
 ---
 title: Proyecto de Desarrollo de Software para Plataformas Móviles
-linkTitle: Home
+linkTitle: Inicio
 ---
 
 Bienvenidos al sitio web de la materia Desarrollo de Software para Plataformas Móviles, de la [Escuela de Educación Secundaria Técnica nº4 de Berazategui](https://tecnica4berazategui.edu.ar), ciclo lectivo 2026.

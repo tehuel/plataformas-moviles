@@ -1,5 +1,5 @@
 ---
-title: "Lista de Compras"
+title: "Lista de compras"
 weight: 38
 tipo: "tp"
 opcional: true
@@ -9,12 +9,12 @@ opcional: true
 
 Construir una lista de compras donde se puedan agregar productos dinámicamente utilizando JavaScript y el DOM.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Entregar un archivo HTML con el código solicitado y las funcionalidades implementadas.
 - Subir el trabajo al repositorio de entregas, en el directorio `tp-lista-compras/`.
 
-### HTML Inicial
+### HTML inicial
 
 ```html
 <!DOCTYPE html>
@@ -82,7 +82,7 @@ Implementar las siguientes funcionalidades en la lista de compras:
 - Ordenar productos: posibilidad de ordenar la lista alfabéticamente.
 - Eliminar productos: cada producto debe poder eliminarse de forma individual.
 
-## Bonus Track
+## Bonus track
 
 - Habilitar la edición del nombre de un producto ya agregado.
 - Marcar productos como comprados: Permitir marcar/desmarcar productos como comprados (por ejemplo, tachando el texto).

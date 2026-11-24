@@ -1,5 +1,5 @@
 ---
-title: "Unidad 3: CSS y Diseño Responsivo"
+title: "Unidad 3: CSS y diseño responsivo"
 weight: 30
 ---
 

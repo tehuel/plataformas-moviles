@@ -1,5 +1,5 @@
 ---
-title: "2.2: Rutas Relativas y Absolutas"
+title: "2.2: Rutas relativas y absolutas"
 weight: 20
 tipo: "apunte"
 opcional: false
@@ -7,7 +7,7 @@ opcional: false
 
 Al construir un sitio web necesitamos referenciar otros archivos o direcciones: imágenes (`src`), enlaces a otras páginas (`href`), hojas de estilo CSS o archivos JavaScript. La forma en que escribimos esa ubicación se llama **ruta** (*path*).
 
-## Rutas Absolutas
+## Rutas absolutas
 
 Una **ruta absoluta** indica la dirección completa de un recurso en la web, incluyendo el protocolo (`https://`) y el dominio.
 
@@ -21,7 +21,7 @@ Una **ruta absoluta** indica la dirección completa de un recurso en la web, inc
 
 Se usan cuando apuntamos a sitios externos o recursos alojados en otro servidor (como un CDN).
 
-## Rutas Relativas
+## Rutas relativas
 
 Una **ruta relativa** indica la ubicación de un archivo **partiendo desde la carpeta del archivo actual**. No incluye dominio ni protocolo, por lo que sigue funcionando aunque movamos el proyecto de carpeta o lo publiquemos en GitHub Pages.
 

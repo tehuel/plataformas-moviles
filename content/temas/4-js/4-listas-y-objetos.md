@@ -1,5 +1,5 @@
 ---
-title: "4.4: Listas y Objetos"
+title: "4.4: Listas y objetos"
 weight: 40
 tipo: "apunte"
 opcional: false

@@ -1,5 +1,5 @@
 ---
-title: "Tablero Kanban de Tareas"
+title: "Tablero Kanban de tareas"
 weight: 20
 tipo: "guia"
 opcional: true

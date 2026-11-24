@@ -1,5 +1,5 @@
 ---
-title: "1.3: Herramientas de Desarrollo (DevTools)"
+title: "1.3: Herramientas de desarrollo (DevTools)"
 weight: 30
 tipo: "apunte"
 opcional: false
@@ -19,7 +19,7 @@ Muestra la estructura HTML interpretada por el navegador y las reglas CSS aplica
 - Permite explorar cómo están anidados los elementos y qué clases o atributos tienen.
 - Permite editar textos, atributos o estilos **en vivo** para probar cambios rápidos antes de llevarlos al código fuente.
 
-## Vista de Dispositivo Móvil
+## Vista de dispositivo móvil
 
 Desde el ícono de celular/tablet (*Toggle device toolbar*, o `Ctrl + Shift + M`) se puede simular el tamaño de pantalla de distintos teléfonos y tablets.
 

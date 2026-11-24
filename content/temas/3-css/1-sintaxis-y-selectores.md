@@ -1,5 +1,5 @@
 ---
-title: "3.1: Sintaxis, Selectores y Cascada"
+title: "3.1: Sintaxis, selectores y cascada"
 weight: 10
 tipo: "apunte"
 opcional: false
@@ -7,7 +7,7 @@ opcional: false
 
 Para controlar cómo se ve una página sin mezclar el diseño dentro del HTML usamos **CSS** (*Cascading Style Sheets*). El primer desafío es conectar ambos lenguajes e indicar con precisión a qué elementos aplicar cada estilo.
 
-## Puesta en Marcha
+## Puesta en marcha
 
 Existen distintas maneras de incluir CSS en un archivo HTML:
 
@@ -93,7 +93,7 @@ Existen selectores que trabajan sobre otros selectores, para funcionar en casos 
 
 Por ejemplo, `:hover` para cuando el puntero está encima, `:visited` para enlaces ya visitados o pseudoclases de posición para el primer y último elemento; hay [muchas más](https://developer.mozilla.org/es/docs/Web/CSS/Pseudo-classes).
 
-## Cascada y Especificidad
+## Cascada y especificidad
 
 Se entiende la especificidad como la importancia que se le da a las declaraciones de CSS para determinar qué reglas aplicar cuando un mismo elemento recibe múltiples estilos en conflicto.
 

@@ -9,12 +9,12 @@ opcional: true
 
 Integrar el framework Bootstrap para mejorar la presentación y la funcionalidad de una página web.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Crear un archivo HTML en la ruta `tp-bootstrap-intro/index.html` con el contenido del HTML inicial.
 - Subir el archivo HTML junto con todos los recursos que consideren necesarios al repositorio de entregas de la materia.
 
-### HTML Inicial
+### HTML inicial
 
 ```html
 <!DOCTYPE html>
@@ -126,7 +126,7 @@ Agregar al menos **dos componentes** de Bootstrap a la página. Algunas sugerenc
 - **Carousel**: Incluir un carrusel de imágenes.
 - **Container**: Para agregar un espaciado a todo el documento.
 
-## Bonus Track
+## Bonus track
 
 Agregar algunos de los componentes más avanzados, activados a través de botones:
 

@@ -1,5 +1,5 @@
 ---
-title: "Fetch con estados loading y error"
+title: "Estados de carga y manejo de errores"
 weight: 55
 tipo: "guia"
 opcional: true
@@ -102,11 +102,11 @@ async function cargarRecurso(url) {
 >
 > `fetch()` solo entra al `catch` si falla la red; si el servidor responde `404` o `500`, debemos lanzar el error manualmente revisando `respuesta.ok`.
 
-## 3. Demo interactiva
+## Demo interactiva
 
 Podemos probar el patrón completo en funcionamiento (e inspeccionar el código fuente con `Ctrl + U` o desde DevTools):
 
-[Ver demo: Fetch con estados loading y error](/demo-loading-errores.html)
+[Ver demo: Estados de carga y manejo de errores](/demos/carga-y-errores.html)
 
 ## Referencias
 

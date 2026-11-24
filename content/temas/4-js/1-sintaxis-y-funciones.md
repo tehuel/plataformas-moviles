@@ -1,5 +1,5 @@
 ---
-title: "4.1: Entornos, Sintaxis y Funciones"
+title: "4.1: Entornos, sintaxis y funciones"
 weight: 10
 tipo: "apunte"
 opcional: false
@@ -25,7 +25,7 @@ Para que una página deje de ser un documento estático y pueda calcular, decidi
 - **Tipado estático:** cada variable tiene un tipo fijo declarado de antemano (ej. Java, C#).
 - **Tipado dinámico:** una misma variable puede guardar valores de distintos tipos a lo largo del programa (como en JavaScript).
 
-## Tipos de Datos (Primitivos)
+## Tipos de datos (primitivos)
 
 - números (enteros y de punto flotante)
 - strings

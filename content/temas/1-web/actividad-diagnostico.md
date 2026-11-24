@@ -1,5 +1,5 @@
 ---
-title: "Diagnóstico Inicial"
+title: "Diagnóstico inicial"
 weight: 15
 tipo: "actividad"
 opcional: true

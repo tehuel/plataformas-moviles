@@ -16,7 +16,7 @@ En resumen: **Git** es la herramienta que versiona el código; **GitHub** es el 
 
 Para crear una cuenta en GitHub ingresamos a [github.com](https://github.com/), hacemos clic en `Sign up` (esquina superior derecha) y completamos el formulario.
 
-## Repositorio de Entregas
+## Repositorio de entregas
 
 Uno de los conceptos clave que se trabajan en GitHub es el de los repositorios.
 

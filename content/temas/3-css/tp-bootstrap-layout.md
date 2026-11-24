@@ -11,7 +11,7 @@ Usar Bootstrap para reconstruir "la estructura" de un sitio web, partiendo de un
 
 [![Diseño esquemático](/img/screen-figma-bootstrap.png) click para ver versión completa del diseño](https://www.figma.com/file/FCPcWiELkdba5KxVf7c3YQ/Grillas---PMoviles?type=design&mode=design)
 
-## Formato de Entrega
+## Formato de entrega
 
 - Crear un archivo `tp-bootstrap-layout/index.html` en el repositorio de entregas de la materia, en GitHub.
 - Verificar el comportamiento en los distintos breakpoints usando el modo responsive de las herramientas de desarrollo (DevTools) y abriendo el sitio publicado en GitHub Pages desde un celular.

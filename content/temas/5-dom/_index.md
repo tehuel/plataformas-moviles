@@ -1,5 +1,5 @@
 ---
-title: "Unidad 5: DOM y Eventos"
+title: "Unidad 5: DOM y eventos"
 weight: 50
 ---
 

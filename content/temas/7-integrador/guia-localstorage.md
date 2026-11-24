@@ -1,5 +1,5 @@
 ---
-title: "Persistencia en el Navegador (localStorage)"
+title: "Persistencia en el navegador (localStorage)"
 weight: 30
 tipo: "guia"
 opcional: true
@@ -9,7 +9,7 @@ En una aplicación solo frontend, todo lo que guardamos en variables de JavaScri
 
 `localStorage` es un espacio de almacenamiento integrado en el navegador que guarda pares **clave → valor** asociados al sitio web y los mantiene aunque se cierre la pestaña.
 
-## Operaciones Básicas
+## Operaciones básicas
 
 ```js
 // Guardar un valor
@@ -23,7 +23,7 @@ console.log(usuario); // "Ana"
 localStorage.removeItem("usuario");
 ```
 
-## Guardar Listas y Objetos (con JSON)
+## Guardar listas y objetos (con JSON)
 
 `localStorage` **solo puede guardar texto (`string`)**. Para guardar listas u objetos de JavaScript los convertimos a texto JSON al guardar y los volvemos a convertir a objetos al leer (ver [6.2: Formato JSON](/temas/6-api/2-json/)):
 

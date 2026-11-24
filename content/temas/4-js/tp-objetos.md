@@ -1,5 +1,5 @@
 ---
-title: "Objetos en JavaScript"
+title: "Objetos"
 weight: 35
 tipo: "tp"
 opcional: false
@@ -9,11 +9,11 @@ opcional: false
 
 Usar el tipo de datos `objeto` dentro del lenguaje JavaScript.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Subir todos los archivos a un directorio `tp-objetos/` en el repositorio de entregas en GitHub. Deberían quedar los archivos (`index.html` y `objetos.js`) dentro del mismo directorio.
 
-### Código Inicial
+### Código inicial
 
 Archivo `index.html`:
 
@@ -192,6 +192,6 @@ console.log("resultado personaMasGrande: ", personaMasGrande(
 
 - No modificar el código provisto.
 
-## Bonus Track
+## Bonus track
 
 - (Opcional) Está permitido agregar casos de pruebas nuevos, además de los casos ya incluidos.

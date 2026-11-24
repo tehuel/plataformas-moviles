@@ -1,5 +1,5 @@
 ---
-title: "6.3: API HTTP"
+title: "6.3: Pedidos HTTP y fetch"
 weight: 30
 tipo: "apunte"
 opcional: false
@@ -7,7 +7,7 @@ opcional: false
 
 Para usar una API HTTP, nuestra aplicación hace lo mismo que hace el navegador cuando visitamos un sitio web (ver [1.1: La Plataforma Web](/temas/1-web/1-plataforma-web/)): envía un **pedido HTTP** a un servidor y recibe una **respuesta HTTP**. La diferencia es que, en lugar de una página en HTML, la respuesta trae datos en JSON.
 
-## Request y Response
+## Request y response
 
 Cada comunicación con la API tiene dos partes:
 
@@ -75,7 +75,7 @@ const id = 4;
 const url = `https://pokeapi.co/api/v2/pokemon/${id}`;
 ```
 
-## Desde el Navegador
+## Desde el navegador
 
 Para acceder desde el navegador, visitamos el endpoint en la URL `https://pokeapi.co/api/v2/pokemon/4` y obtenemos una respuesta en formato JSON.
 
@@ -152,7 +152,7 @@ async function obtenerPokemon(id) {
 }
 ```
 
-En una aplicación real, además de mostrar el error en la consola, conviene avisarle a la persona usuaria con un mensaje en la página y combinarlo con un indicador de carga. Ver la [guía de estados de carga y manejo de errores](/temas/6-api/guia-loading-y-errores/) para un modelo completo con Bootstrap.
+En una aplicación real, además de mostrar el error en la consola, conviene avisarle a la persona usuaria con un mensaje en la página y combinarlo con un indicador de carga. Ver la [guía de estados de carga y manejo de errores](/temas/6-api/guia-carga-y-errores/) para un modelo completo con Bootstrap.
 
 </details>
 

@@ -1,5 +1,5 @@
 ---
-title: "Media Queries"
+title: "Media queries"
 weight: 27
 tipo: "tp"
 opcional: true
@@ -9,13 +9,13 @@ opcional: true
 
 Definir estilos condicionales utilizando media queries para adaptar el diseño a diferentes dispositivos.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Crear un archivo HTML en la ruta `tp-media-queries/index.html`, con el contenido del HTML inicial.
 - Crear una hoja de estilos CSS vinculada al HTML, en la ruta `tp-media-queries/style.css`.
 - Subir ambos archivos al repositorio de entregas.
 
-### HTML Inicial
+### HTML inicial
 
 ```html
 <!DOCTYPE html>

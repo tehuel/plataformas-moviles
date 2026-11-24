@@ -1,5 +1,5 @@
 ---
-title: "Funciones en JavaScript"
+title: "Funciones"
 weight: 15
 tipo: "tp"
 opcional: false
@@ -9,12 +9,12 @@ opcional: false
 
 Practicar la definición y el uso de funciones en JavaScript.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Crear un archivo HTML en la ruta `tp-funciones/index.html`, con el contenido del HTML inicial.
 - Subir el archivo al repositorio de entregas.
 
-### HTML Inicial
+### HTML inicial
 
 ```html
 <!DOCTYPE html>
@@ -179,6 +179,6 @@ console.log(palabraInvertida("abc"))
 
 - No modificar el código provisto.
 
-## Bonus Track
+## Bonus track
 
 - (Opcional) Está permitido agregar casos de pruebas nuevos, además de los casos ya incluidos.

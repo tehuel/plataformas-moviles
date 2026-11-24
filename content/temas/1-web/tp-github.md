@@ -120,7 +120,7 @@ Si acceden a la URL `https://{usuario}.github.io/plataformas-moviles-entregas` d
 
 ---
 
-## Posibles Problemas
+## Posibles problemas
 
 Llegar a alguno de los siguientes problemas no es algo negativo, por el contrario, indica que el proyecto ya estaría correctamente configurado.
 

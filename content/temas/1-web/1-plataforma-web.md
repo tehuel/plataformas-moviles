@@ -1,5 +1,5 @@
 ---
-title: "1.1: La Plataforma Web"
+title: "1.1: La plataforma web"
 weight: 10
 tipo: "apunte"
 opcional: false
@@ -47,7 +47,7 @@ HTTP, que significa Protocolo de Transferencia de Hipertexto (*Hypertext Transfe
 - **Códigos de Estado:** números que resumen cómo salió el pedido (por ejemplo, `200` OK, `404` no encontrado, `500` error del servidor).
 - **"Sin Estado" (*stateless*):** cada pedido es independiente; el servidor no recuerda automáticamente los pedidos anteriores.
 
-## Historia y Monopolios
+## Historia y monopolios
 
 Recorremos la historia de los navegadores y las problemáticas que puede tener un monopolio en ese territorio:
 
@@ -55,7 +55,7 @@ Recorremos la historia de los navegadores y las problemáticas que puede tener u
 - Hace que los sitios dejen de funcionar en todos los navegadores.
 - Hace que las empresas "sean dueñas" de internet.
 
-## Estándares y Especificaciones
+## Estándares y especificaciones
 
 Todas las tecnologías que componen la web están definidas por estándares, y eso permite la interoperabilidad y la compatibilidad entre dispositivos y navegadores.
 

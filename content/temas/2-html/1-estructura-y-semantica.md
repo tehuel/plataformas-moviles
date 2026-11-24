@@ -1,5 +1,5 @@
 ---
-title: "2.1: Estructura, Semántica y Accesibilidad"
+title: "2.1: Estructura, semántica y accesibilidad"
 weight: 10
 tipo: "apunte"
 opcional: false
@@ -9,7 +9,7 @@ Un archivo de texto plano no le alcanza al navegador para saber qué parte es un
 
 La esencia de HTML es el "marcado" de elementos mediante **etiquetas** encerradas entre corchetes angulares (`<>`). Cada etiqueta representa un tipo de contenido o estructura y puede contener **atributos** que aportan información adicional.
 
-## Estructura del Documento
+## Estructura del documento
 
 La estructura básica de un documento HTML se compone de las siguientes etiquetas:
 
@@ -35,7 +35,7 @@ La estructura básica de un documento HTML se compone de las siguientes etiqueta
 
 > En el ejemplo se puede observar que las etiquetas se *cierran* escribiendo `</etiqueta>`.
 
-## Etiqueta y Atributos
+## Etiqueta y atributos
 
 Detalle de cada uno de los componentes de una etiqueta HTML:
 
@@ -50,7 +50,7 @@ Los **atributos** se escriben dentro de la etiqueta de apertura como pares `nomb
 - `alt`: Texto alternativo descriptivo para una imagen (`<img>`).
 - `href`: Ruta o URL destino de un enlace (`<a>`).
 
-## Jerarquía en Árbol
+## Jerarquía en árbol
 
 Las etiquetas HTML se **anidan** unas dentro de otras formando una **estructura de árbol**. Cada elemento tiene una relación de parentesco con los demás:
 
@@ -72,7 +72,7 @@ html
 
 Entender el HTML como un árbol ayuda a estructurar bien el documento y a respetar el anidamiento correcto de las etiquetas.
 
-## Familias de Etiquetas
+## Familias de etiquetas
 
 Dentro del `<body>` conviene pensar las etiquetas agrupadas según el rol que cumplen en el documento:
 
@@ -138,7 +138,7 @@ Para consultar todas las etiquetas disponibles: [Documentación de Referencia de
 </html>
 ```
 
-## Accesibilidad Básica
+## Accesibilidad básica
 
 La accesibilidad web busca que los sitios y aplicaciones puedan ser usados por todas las personas, incluidas aquellas que utilizan lectores de pantalla o navegan únicamente con teclado.
 

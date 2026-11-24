@@ -1,11 +1,11 @@
 ---
-title: "Parámetros en la URL (Query Params)"
+title: "Parámetros en la URL (query params)"
 weight: 40
 tipo: "guia"
 opcional: true
 ---
 
-Los **Query Params** (también llamados *Search Params*) son parte de la cadena de consulta de una URL y sirven para pasar información adicional al navegar hacia una página web (ver también [2.2: Rutas](/temas/2-html/2-rutas/) y [6.3: API HTTP](/temas/6-api/3-api-http/)).
+Los **Query Params** (también llamados *Search Params*) son parte de la cadena de consulta de una URL y sirven para pasar información adicional al navegar hacia una página web (ver también [2.2: Rutas](/temas/2-html/2-rutas/) y [6.3: Pedidos HTTP y fetch](/temas/6-api/3-pedidos-http/)).
 
 Aparecen al final de la URL después del signo `?` como pares `clave=valor` separados por `&`:
 
@@ -15,7 +15,7 @@ https://www.ejemplo.com/detalle.html?nombre=Juan&edad=25
 
 En ese ejemplo, las claves son `nombre` y `edad`, y sus valores son `"Juan"` y `"25"`.
 
-## Leer Parámetros con `URLSearchParams`
+## Leer parámetros con `URLSearchParams`
 
 El navegador expone la cadena de consulta de la página actual en `window.location.search`. Para leer cada parámetro de forma directa usamos el objeto nativo **`URLSearchParams`** y su método `.get()`:
 
@@ -30,7 +30,7 @@ const rol = params.get("rol");       // null (si el parámetro no existe)
 
 > **Importante:** `.get()` siempre devuelve un `string`, o `null` si el parámetro no está presente en la URL.
 
-## Uso típico en el Integrador: Listado → Detalle
+## Uso típico en el integrador: listado → detalle
 
 Un caso muy común en una web app es tener una página de listado (`index.html`) y otra de detalle (`detalle.html`) que muestra información ampliada según el elemento elegido:
 

@@ -1,5 +1,5 @@
 ---
-title: "5.1: DOM y Eventos básicos"
+title: "5.1: DOM y eventos básicos"
 weight: 10
 tipo: "apunte"
 opcional: false
@@ -13,15 +13,15 @@ Una **API** (*Application Programming Interface*) es un conjunto de reglas y fun
 
 A través del DOM, el navegador representa el documento HTML como objetos y métodos que podemos leer y modificar desde JavaScript.
 
-## Organización en Árbol
+## Organización en árbol
 
-Al igual que la [jerarquía en árbol de HTML](/temas/2-html/1-html/#jerarquía-en-árbol), el DOM representa el documento como un árbol de nodos (raíz, padres, hijos y hojas) que JavaScript puede recorrer y modificar en tiempo real.
+Al igual que la [jerarquía en árbol de HTML](/temas/2-html/1-estructura-y-semantica/#jerarquía-en-árbol), el DOM representa el documento como un árbol de nodos (raíz, padres, hijos y hojas) que JavaScript puede recorrer y modificar en tiempo real.
 
 ![Representación en árbol de los nodos de un documento HTML en el DOM](/img/dom-tree.png)
 
 Fuente: [Wikipedia](https://en.wikipedia.org/wiki/Document_Object_Model)
 
-## Buscar y Modificar Elementos
+## Buscar y modificar elementos
 
 Para buscar y seleccionar elementos dentro del DOM con [selectores de CSS](/temas/3-css/1-sintaxis-y-selectores/) podemos usar `document.querySelector()` y `document.querySelectorAll()`.
 

@@ -1,5 +1,5 @@
 ---
-title: "Lista de Contactos"
+title: "Lista de contactos"
 weight: 35
 tipo: "tp"
 opcional: false
@@ -9,13 +9,13 @@ opcional: false
 
 Construir una lista de contactos, ordenada alfabéticamente, y agregar funcionalidades avanzadas de gestión.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Entregar un archivo HTML con el código solicitado y las funcionalidades implementadas.
 - Subir el trabajo al repositorio de entregas, en el directorio `tp-lista-contactos/`.
 - Comprobar el funcionamiento en el modo responsive de las herramientas de desarrollo (DevTools) y abriendo la URL de GitHub Pages desde un celular.
 
-### HTML Inicial
+### HTML inicial
 
 ```html
 <!DOCTYPE html>
@@ -105,7 +105,7 @@ Implementar las siguientes funcionalidades:
 - Agregar la opción de marcar como favorito un contacto.
 - Agregar opción para ver solo los contactos favoritos.
 
-## Bonus Track
+## Bonus track
 
 - Permitir editar los datos de un contacto ya agregado.
 - Agregar la opción de eliminar contactos individualmente.

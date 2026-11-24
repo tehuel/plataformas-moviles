@@ -23,7 +23,7 @@ Este es un recorte (simplificado) de la información que devuelve la PokéAPI so
 }
 ```
 
-## Reglas Básicas
+## Reglas básicas
 
 - Los datos se organizan en **objetos** `{ }`, con pares `"clave": valor`, y **listas** `[ ]`.
 - Las claves van **siempre entre comillas dobles** (`"name"`, no `name` ni `'name'`).
@@ -35,7 +35,7 @@ Este es un recorte (simplificado) de la información que devuelve la PokéAPI so
 	- otro objeto `{ }` o una lista `[ ]`
 - No puede haber una coma después del último elemento.
 
-## JSON vs Objetos de JavaScript
+## JSON vs objetos de JavaScript
 
 JSON se parece mucho a un objeto de JavaScript, pero hay una diferencia importante: **JSON es texto** (un string), mientras que un objeto es un valor con el que JavaScript puede trabajar.
 
@@ -54,7 +54,7 @@ const textoNuevo = JSON.stringify(pokemon);  // de objeto a texto
 console.log(textoNuevo);                     // '{"id":4,"name":"charmander"}'
 ```
 
-## Acceder a los Datos
+## Acceder a los datos
 
 Una vez convertido a objeto, accedemos a los datos igual que con cualquier objeto o lista de JavaScript (ver [4.2: Listas](/temas/4-js/2-listas/), [4.3: Objetos](/temas/4-js/3-objetos/) y [4.4: Listas y Objetos](/temas/4-js/4-listas-y-objetos/)). Con el ejemplo de Charmander:
 
@@ -65,7 +65,7 @@ pokemon.types[0]              // el primer elemento de la lista
 pokemon.types[0].type.name    // "fire"
 ```
 
-> Cuando pedimos datos a una API con `fetch`, la conversión de texto a objeto la hace `respuesta.json()`, que vemos en [6.3](/temas/6-api/3-api-http/).
+> Cuando pedimos datos a una API con `fetch`, la conversión de texto a objeto la hace `respuesta.json()`, que vemos en [6.3](/temas/6-api/3-pedidos-http/).
 
 ---
 

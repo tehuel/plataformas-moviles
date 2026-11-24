@@ -38,7 +38,7 @@ Ejemplos de APIs HTTP:
 - [API de Google Maps](https://developers.google.com/maps/documentation)
 - [API de Mercado Pago](https://www.mercadopago.com.ar/developers/es/reference)
 
-## Diagrama
+## Relación entre interfaces y APIs
 
 Yendo desde lo más general hacia lo más específico, podemos pensar la relación entre Interfaces, APIs y APIs HTTP como se ve en el diagrama
 
@@ -58,7 +58,7 @@ Yendo desde lo más general hacia lo más específico, podemos pensar la relaci�
 +---------------------------------------+
 ```
 
-## Arquitectura de una Aplicación: Front-end y Back-end
+## Front-end y back-end
 
 Las aplicaciones que usan una API HTTP suelen dividirse en dos partes, cada una con su propia responsabilidad:
 

@@ -9,7 +9,7 @@ opcional: false
 
 Practicar el uso del sistema de grillas de Bootstrap para construir diferentes layouts responsivos.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Crear los siguientes archivos (todo dentro de una carpeta `tp-bootstrap-grilla/`):
     - `tp-bootstrap-grilla/layout-1.html`
@@ -18,7 +18,7 @@ Practicar el uso del sistema de grillas de Bootstrap para construir diferentes l
     - `tp-bootstrap-grilla/index.html` (índice con enlaces a cada uno de los layouts).
 - Subir todos los archivos al repositorio de entregas y verificar cada breakpoint en el modo responsive de las herramientas de desarrollo (DevTools) y abriendo la URL de GitHub Pages desde el celular.
 
-### HTML Inicial
+### HTML inicial
 
 ```html
 <!DOCTYPE html>

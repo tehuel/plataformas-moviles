@@ -7,7 +7,7 @@ opcional: false
 
 Los componentes de [Bootstrap](https://getbootstrap.com/docs/5.3/components/accordion/) permiten armar interfaces responsivas combinando clases predefinidas sin escribir CSS desde cero.
 
-## Colores Semánticos
+## Colores semánticos
 
 Los [colores en Bootstrap](https://getbootstrap.com/docs/5.3/utilities/colors/) se nombran según su **significado**, y esos mismos nombres se reutilizan como sufijo en botones, alertas, fondos y bordes:
 
@@ -88,7 +88,7 @@ Para dar respuesta visual al usuario (por ejemplo, mientras se consulta una API 
 </div>
 ```
 
-## Utilidades Básicas
+## Utilidades básicas
 
 Además de componentes, Bootstrap incluye [clases utilitarias](https://getbootstrap.com/docs/5.3/utilities/api/) para ajustes rápidos sin escribir reglas CSS:
 

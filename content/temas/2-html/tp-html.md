@@ -9,7 +9,7 @@ opcional: false
 
 Crear un archivo HTML estructurado correctamente a partir de un artículo de Wikipedia, aplicando etiquetas semánticas y respetando la jerarquía del contenido.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Crear un archivo HTML en la ruta `tp-html/index.html`.
 - Subir el archivo al repositorio de entregas de la materia y agregar un enlace al trabajo en el `index.html` de la raíz del repositorio.

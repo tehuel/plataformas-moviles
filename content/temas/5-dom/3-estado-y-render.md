@@ -1,5 +1,5 @@
 ---
-title: "5.3: Estado, Render y Eventos Dinámicos"
+title: "5.3: Estado, render y eventos dinámicos"
 weight: 30
 tipo: "apunte"
 opcional: false
@@ -24,7 +24,7 @@ La estrategia se organiza en tres partes bien diferenciadas:
            '-------------- Evento (click, submit) ---------------'
 ```
 
-## Eventos en Elementos Dinámicos
+## Eventos en elementos dinámicos
 
 Cuando dibujamos una lista de elementos con `forEach`, muchas veces cada ítem necesita sus propios botones (por ejemplo, "Marcar favorito", "Eliminar" o "Ver detalle").
 
@@ -74,7 +74,7 @@ mostrarListado();
 
 Observá que cada botón "recuerda" sobre qué `tarea` (o `indice`) actúa. Cuando el usuario hace clic, solo actualizamos el array `tareas` y llamamos a `mostrarListado()` para que la pantalla vuelva a coincidir con el estado.
 
-## Filtrar sin Perder Datos
+## Filtrar sin perder datos
 
 Si queremos mostrar solo una parte del listado (por ejemplo, solo tareas pendientes o resultados que coincidan con una búsqueda), **no borramos elementos del array original**. En cambio, guardamos el criterio de filtro en el estado y usamos `.filter()` dentro del render:
 
@@ -96,7 +96,7 @@ De esta forma, al desactivar el filtro, todos los datos originales siguen intact
 
 Podemos ver este patrón completo en funcionamiento (agregar, completar, eliminar y filtrar tareas usando Bootstrap) y revisar su código fuente desde DevTools:
 
-[Ver demo: Lista de Tareas](/demo-tareas.html)
+[Ver demo: Lista de Tareas](/demos/tareas.html)
 
 ---
 

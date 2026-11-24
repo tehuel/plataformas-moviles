@@ -1,5 +1,5 @@
 ---
-title: "Unidad 7: Trabajo Integrador"
+title: "Unidad 7: Trabajo integrador"
 weight: 70
 tipo: "tp"
 ---
@@ -7,7 +7,7 @@ tipo: "tp"
 Este trabajo reúne **todos los temas vistos durante el año** y se realiza en **equipo**.
 Se organiza en **iteraciones** para que puedan planificar, avanzar y mejorar de manera ordenada.
 
-## Organización del Proyecto
+## Organización del proyecto
 
 - Formato de trabajo: iterativo e incremental.
 - Duración: iteraciones de 1 semana
@@ -17,7 +17,7 @@ Se organiza en **iteraciones** para que puedan planificar, avanzar y mejorar de 
 
 El objetivo es que vivan un proceso real de trabajo en equipo: planificar, desarrollar, resolver problemas y mejorar.
 
-## Equipos, Temas y Alcance
+## Equipos, temas y alcance
 
 - Cada equipo elige el tema de su proyecto.
 - Lo ideal son equipos de hasta 3 integrantes.

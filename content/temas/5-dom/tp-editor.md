@@ -1,5 +1,5 @@
 ---
-title: "Editor de Texto"
+title: "Editor de texto"
 weight: 28
 tipo: "tp"
 opcional: true
@@ -10,12 +10,12 @@ opcional: true
 Desarrollar un editor de texto básico que permita aplicar distintos estilos al texto utilizando JavaScript y manipulaciones del DOM.
 
 
-## Formato de Entrega
+## Formato de entrega
 
 - Crear un archivo HTML en la ruta `tp-editor/index.html` con el contenido inicial proporcionado.
 - Subir el archivo al repositorio de entregas.
 
-### HTML Inicial
+### HTML inicial
 
 ```html
 <!DOCTYPE html>
@@ -114,6 +114,6 @@ Desarrollar un editor de texto básico que permita aplicar distintos estilos al 
 - Mostrar el estado actual de cada estilo en los botones correspondientes. Esto puede hacerse cambiando el color o el texto del botón para indicar si el estilo está activado o no.
 - Agregar una funcionalidad para modificar el tamaño del texto.
 
-## Bonus Track
+## Bonus track
 
 - (Opcional) Explorar y añadir otras funcionalidades que puedan mejorar la experiencia del editor de texto.

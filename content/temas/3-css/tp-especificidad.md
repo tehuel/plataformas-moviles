@@ -9,13 +9,13 @@ opcional: true
 
 Practicar el uso de la especificidad en CSS para aplicar estilos de manera precisa.
 
-## Formato de Entrega
+## Formato de entrega
 
 - Crear un archivo HTML en la ruta `tp-especificidad/index.html`, con el contenido del HTML inicial.
 - Crear una hoja de estilos CSS vinculada al HTML.
 - Subir ambos archivos al repositorio de entregas.
 
-### HTML Inicial
+### HTML inicial
 
 ```html
 <!DOCTYPE html>
@@ -118,7 +118,7 @@ Dentro de este archivo CSS, siempre teniendo en cuenta las reglas ya existentes 
 
 7. Una regla para que los párrafos sin id tengan un color de fondo `rgba(190, 120, 240, 0.6)`.
 
-## Bonus Track
+## Bonus track
 
 1. Una regla para que el texto del elemento `p.fuente` tenga color `#000`.
 

@@ -1,5 +1,5 @@
 ---
-title: "Unidad 1: La Web y el Entorno de Trabajo"
+title: "Unidad 1: La web y el entorno de trabajo"
 weight: 10
 ---
 
