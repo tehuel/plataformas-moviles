@@ -1,4 +1,7 @@
-{{- $src := strings.TrimPrefix "/" .Destination | relURL -}}
+{{- $src := .Destination -}}
+{{- if hasPrefix $src "/" -}}
+  {{- $src = strings.TrimPrefix "/" $src | relURL -}}
+{{- end -}}
 {{- if .IsBlock -}}
 <figure>
   <img src="{{ $src | safeURL }}" alt="{{ .PlainText }}">
