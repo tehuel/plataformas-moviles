@@ -1,6 +1,6 @@
 ---
 title: "5.2: DOM Dinámico y Formularios"
-weight: 12
+weight: 20
 tipo: "apunte"
 opcional: false
 ---

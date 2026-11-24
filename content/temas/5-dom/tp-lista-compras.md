@@ -1,6 +1,6 @@
 ---
 title: "Lista de Compras"
-weight: 28
+weight: 38
 tipo: "tp"
 opcional: true
 ---

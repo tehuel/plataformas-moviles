@@ -1,6 +1,6 @@
 ---
 title: "Artículo estructurado con HTML"
-weight: 20
+weight: 25
 tipo: "tp"
 opcional: false
 ---

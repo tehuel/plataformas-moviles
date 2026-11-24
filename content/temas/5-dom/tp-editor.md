@@ -1,6 +1,6 @@
 ---
 title: "Editor de Texto"
-weight: 18
+weight: 28
 tipo: "tp"
 opcional: true
 ---

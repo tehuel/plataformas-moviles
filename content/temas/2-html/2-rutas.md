@@ -1,6 +1,6 @@
 ---
 title: "2.2: Rutas Relativas y Absolutas"
-weight: 15
+weight: 20
 tipo: "apunte"
 opcional: false
 ---

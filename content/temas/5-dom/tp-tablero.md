@@ -1,6 +1,6 @@
 ---
 title: "Tablero de Puntos"
-weight: 15
+weight: 25
 tipo: "tp"
 opcional: false
 ---

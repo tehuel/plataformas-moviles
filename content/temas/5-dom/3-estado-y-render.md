@@ -1,6 +1,6 @@
 ---
 title: "5.3: Estado, Render y Eventos Dinámicos"
-weight: 20
+weight: 30
 tipo: "apunte"
 opcional: false
 ---

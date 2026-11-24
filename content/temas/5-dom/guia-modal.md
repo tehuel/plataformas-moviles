@@ -1,6 +1,6 @@
 ---
 title: "Modales con Bootstrap"
-weight: 30
+weight: 40
 tipo: "guia"
 opcional: true
 ---
