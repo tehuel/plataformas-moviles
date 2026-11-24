@@ -4,9 +4,9 @@
 {{- end -}}
 {{- if .IsBlock -}}
 <figure>
-  <img src="{{ $src | safeURL }}" alt="{{ .PlainText }}">
-  {{- with .Title }}<figcaption>{{ . }}</figcaption>{{ end -}}
+  <img class="img-fluid" src="{{ $src | safeURL }}" alt="{{ .PlainText }}">
+  {{- with .Title }}<figcaption class="figure-caption text-end fst-italic">{{ . }}</figcaption>{{ end -}}
 </figure>
 {{- else -}}
-<img src="{{ $src | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+<img class="img-fluid" src="{{ $src | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}>
 {{- end -}}
