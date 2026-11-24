@@ -7,7 +7,7 @@ menu:
 
 Listado de recursos generales que acompañan a la materia.
 
-## Documentación 📚
+## Documentación
 - [MDN - Primeros pasos en la web](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web)
 - [MDN - Referencia de elementos HTML](https://developer.mozilla.org/es/docs/Web/HTML/Element)
 - [GitHub](https://github.com)
@@ -15,7 +15,7 @@ Listado de recursos generales que acompañan a la materia.
 - [Referencia CSS](https://cssreference.io/) (en inglés)
 - [Documentación Git](https://git-scm.com/docs/git/es)
 
-## APIs ⚙️
+## APIs
 - Listados de APIs: [github.com/public-apis](https://github.com/public-apis/public-apis), [publicapis.dev](https://publicapis.dev/), [publicapis.io](https://publicapis.io/)
 - [Listado de APIs públicas sin autorización](https://mixedanalytics.com/blog/list-actually-free-open-no-auth-needed-apis/)
 - [API de APIs](https://api.apis.guru/v2/list.json)
@@ -38,14 +38,14 @@ Listado de recursos generales que acompañan a la materia.
 - [Cloudflare Pages](https://pages.cloudflare.com/) Fullstack
 - [InfinityFree](https://www.infinityfree.com/) Fullstack (PHP + MySQL)
 
-## Herramientas 🛠
+## Herramientas
 - [Usar Google Sheets como API JSON](https://benborgers.com/posts/google-sheets-json)
 - [Caniuse](https://caniuse.com/) (página para chequear el soporte de los navegadores con JS y otras herramientas.)
 - [Lipsum](https://lipsum.com/) (contenido de relleno)
 - [Picsum Fotos](https://picsum.photos/) (contenido de relleno, pero para fotos)
 - [Colorhunt](https://colorhunt.co/) (para elegir paleta de colores)
 
-## Extra 🤩
+## Extra
 - [Developer Roadmap](https://roadmap.sh/)
 - [DevDocs](https://devdocs.io) (documentación de muchos lenguajes, frameworks, etc., pero está en inglés.)
 - [Scripts JS para DOM](https://phuoc.ng/collection/html-dom/) (un montón de scripts para resolver distintos problemas del DOM.)
