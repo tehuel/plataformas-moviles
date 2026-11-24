@@ -5,8 +5,6 @@ tipo: "apunte"
 opcional: false
 ---
 
-Queremos usar la plataforma web para desarrollar nuestras aplicaciones, ya que funciona en todas las plataformas —antiguas, actuales y futuras— y es completamente abierta, basada en especificaciones.
-
 ## Plataformas Móviles
 
 ¿Cómo definimos qué es y qué no es una plataforma móvil?
@@ -35,6 +33,8 @@ No podemos clasificar smartphones y computadoras de una manera absoluta, sin imp
 - iOS
 	- Xcode
 	- Swift, SwiftUI
+
+Por eso elegimos la **plataforma web** para desarrollar nuestras aplicaciones: no nos importa distinguir "móvil" de "no móvil", sino adaptarnos a las características de cada dispositivo. Además funciona en todas las plataformas —antiguas, actuales y futuras— y es completamente abierta, basada en especificaciones.
 
 ## Cómo funciona un navegador
 
