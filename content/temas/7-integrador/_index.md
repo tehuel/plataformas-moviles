@@ -11,9 +11,9 @@ Se organiza en **iteraciones** para que puedan planificar, avanzar y mejorar de 
 
 - Formato de trabajo: iterativo e incremental.
 - Duración: iteraciones de 1 semana
-- Dinámica: 
-	- 1 semana para trabajar en cada iteración.
-	- Al final de cada iteración, reunión breve en clase para revisar avances, corregir y definir objetivos para la próxima.
+- Dinámica:
+  - 1 semana para trabajar en cada iteración.
+  - Al final de cada iteración, reunión breve en clase para revisar avances, corregir y definir objetivos para la próxima.
 
 El objetivo es que vivan un proceso real de trabajo en equipo: planificar, desarrollar, resolver problemas y mejorar.
 
