@@ -77,7 +77,7 @@ Entender el HTML como un árbol ayuda a estructurar bien el documento y a respet
 Dentro del `<body>` conviene pensar las etiquetas agrupadas según el rol que cumplen en el documento:
 
 ### 1. Estructura y secciones (HTML semántico)
-Organizan las grandes zonas de la página comunicando su significado al navegador, a lectores de pantalla y a buscadores, en lugar de usar solo contenedores genéricos:
+*Semántica* refiere al significado de las palabras. En HTML significa elegir cada etiqueta según qué representa el contenido (y no según cómo se ve), comunicando su rol al navegador, a lectores de pantalla y a buscadores en lugar de usar solo contenedores genéricos:
 
 - `<header>`: Cabecera del documento o de una sección.
 - `<nav>`: Bloque principal de enlaces de navegación.

@@ -9,11 +9,22 @@ Para controlar cómo se ve una página sin mezclar el diseño dentro del HTML us
 
 ## Puesta en marcha
 
-Existen distintas maneras de incluir CSS en un archivo HTML:
+Existen tres maneras de incluir CSS en un archivo HTML:
 
-- Usando una etiqueta `<link>` dentro del `<head>` de un documento HTML (indicando la [ruta](/temas/2-html/2-rutas/) al archivo `.css`).
-- Usando una etiqueta `<style>` dentro del `<head>` o del `<body>` de un documento HTML.
-- Agregando un atributo `style=""` a una etiqueta HTML directamente; esto se conoce como estilo *inline* (en línea).
+1. **Archivo externo con `<link>` (recomendado):** se vincula dentro del `<head>` indicando la [ruta](/temas/2-html/2-rutas/) al archivo `.css`.
+   ```html
+   <link rel="stylesheet" href="estilo.css">
+   ```
+2. **Bloque `<style>`:** se escribe CSS dentro del propio archivo HTML (en el `<head>` o el `<body>`).
+   ```html
+   <style>
+       p { color: navy; }
+   </style>
+   ```
+3. **Estilo *inline* (en línea):** se agrega el atributo `style=""` directo en una etiqueta HTML (conviene evitarlo salvo casos puntuales).
+   ```html
+   <p style="color: navy;">Hola</p>
+   ```
 
 ## Lenguaje CSS
 
@@ -89,9 +100,9 @@ Para más detalles se puede consultar la documentación de [Combinadores de CSS]
 
 ### Pseudoclases
 
-Existen selectores que trabajan sobre otros selectores, para funcionar en casos y estados específicos.
+Existen selectores que trabajan sobre otros selectores para aplicar estilos en estados específicos de un elemento.
 
-Por ejemplo, `:hover` para cuando el puntero está encima, `:visited` para enlaces ya visitados o pseudoclases de posición para el primer y último elemento; hay [muchas más](https://developer.mozilla.org/es/docs/Web/CSS/Pseudo-classes).
+Por ejemplo, `:hover` cuando el puntero está encima, `:focus` cuando un campo o botón está enfocado, `:visited` para enlaces ya visitados o pseudoclases de posición para el primer y último elemento; hay [muchas más](https://developer.mozilla.org/es/docs/Web/CSS/Pseudo-classes).
 
 ## Cascada y especificidad
 
@@ -116,6 +127,17 @@ Una forma muy clara de ver lo que se puede hacer con CSS es comparar cómo un mi
 Estos ejemplos muestran cómo el contenido y el diseño pueden ir separados, algo clave en desarrollo web.
 
 ## Detalles adicionales
+
+<details>
+    <summary>Pseudoelementos (<code>::first-letter</code>, <code>::selection</code>, <code>::after</code>)</summary>
+
+Mientras las **pseudoclases** (`:`) seleccionan un *estado* del elemento, los **pseudoelementos** (`::`) permiten estilizar una *parte específica* de un elemento:
+
+- `p::first-letter`: la primera letra de un párrafo.
+- `::selection`: el texto seleccionado por el usuario.
+- `::before` y `::after`: contenido decorativo antes o después del elemento.
+
+</details>
 
 <details>
     <summary>Cálculo de especificidad y Batificity</summary>
