@@ -14,7 +14,7 @@ Construir una aplicación web con HTML, CSS (Bootstrap) y JavaScript que consuma
 - Crear un directorio `tp-api/` en su repositorio de entregas y subir un archivo `tp-api/index.html`, junto con los archivos JS y CSS correspondientes.
 - Verificar el diseño y el funcionamiento de la aplicación en el modo responsive de las herramientas de desarrollo (DevTools) y abriendo la URL de GitHub Pages desde un celular.
 
-## Requisitos
+## Consigna
 
 1. **Listado de comidas**: mostrar una grilla de tarjetas responsivas usando el sistema de grillas y componentes Card de Bootstrap a partir de `GET /comidas` (se recomienda usar el patrón [Estado → Render](/temas/5-dom/3-estado-y-render/)). Cada tarjeta debe incluir:
    - Imagen (`imagen`)
@@ -29,7 +29,7 @@ Construir una aplicación web con HTML, CSS (Bootstrap) y JavaScript que consuma
    - Región geográfica de origen (`region`)
    - Listado de ingredientes principales (`ingredientes_principales`)
 
-## Opcionales (Power Ups)
+## Bonus Track
 
 1. **Buscador en tiempo real**: agregar un campo de texto para buscar platos por su nombre utilizando el parámetro `?busqueda=...`.
 2. **Paginación**: controles para navegar entre páginas (botones "Anterior / Siguiente" o botón "Cargar más"), aprovechando los parámetros `pagina` y `limite` de la API, junto con los metadatos devueltos (`pagina`, `paginas`, `total`).
@@ -42,7 +42,7 @@ Construir una aplicación web con HTML, CSS (Bootstrap) y JavaScript que consuma
 ## Detalles adicionales
 
 <details>
-    <summary>Ejemplo de petición POST con fetch (Power Up: Likes)</summary>
+    <summary>Ejemplo de petición POST con fetch (Bonus Track: Likes)</summary>
 
 Para enviar un pedido `POST` que sume un like o voto al contador de un plato:
 
