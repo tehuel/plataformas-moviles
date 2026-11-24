@@ -24,7 +24,7 @@ Construir una lista de contactos, ordenada alfabéticamente, y agregar funcional
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Lista de Contactos - DOM y JavaScript</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
     <div class="container my-1 my-sm-2 my-md-4 my-lg-5">
@@ -49,7 +49,7 @@ Construir una lista de contactos, ordenada alfabéticamente, y agregar funcional
         </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
     <script>
         let contactos = [
             {
