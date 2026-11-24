@@ -22,7 +22,8 @@
 				{{ end }}
 			{{ end }}
 
-			{{ if or (gt (len $items) 0) $unidad.Params.integrador }}
+			{{ $esUnidadTp := eq $unidad.Params.tipo "tp" }}
+			{{ if or (gt (len $items) 0) $esUnidadTp }}
 				<section class="my-4">
 					<h2 class="h4 text-muted border-bottom pb-2 mb-3">{{ $unidad.Title }}</h2>
 					{{ range $items }}
@@ -31,10 +32,10 @@
 							{{ partial "badges.html" . }}
 						</h3>
 					{{ end }}
-					{{ if $unidad.Params.integrador }}
+					{{ if $esUnidadTp }}
 						<h3 class="h4 mb-3">
-							<a href="{{ $unidad.RelPermalink }}">Trabajo Integrador</a>
-							<span class="badge text-bg-primary ms-1">TP</span>
+							<a href="{{ $unidad.RelPermalink }}">{{ $unidad.Title }}</a>
+							{{ partial "badges.html" $unidad }}
 						</h3>
 					{{ end }}
 				</section>

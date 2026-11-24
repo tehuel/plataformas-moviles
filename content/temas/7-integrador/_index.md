@@ -1,7 +1,7 @@
 ---
 title: "Unidad 7: Trabajo Integrador"
 weight: 70
-integrador: true
+tipo: "tp"
 ---
 
 Este trabajo reúne **todos los temas vistos durante el año** y se realiza en **equipo**.
