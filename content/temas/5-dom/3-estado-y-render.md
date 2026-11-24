@@ -92,11 +92,11 @@ function mostrarListado() {
 
 De esta forma, al desactivar el filtro, todos los datos originales siguen intactos.
 
-## Demo Interactiva
+## Demo interactiva
 
 Podés ver este patrón completo en funcionamiento (agregar, completar, eliminar y filtrar tareas usando Bootstrap) y revisar su código fuente desde DevTools:
 
-👉 [Ver demo de Lista de Tareas](/demo-tareas.html)
+[Ver demo: Lista de Tareas](/demo-tareas.html)
 
 > Este mismo patrón es el que usamos en [Unidad 6: APIs HTTP](/temas/6-api/): la única diferencia será que los datos iniciales llegan desde un `fetch()` en lugar de estar escritos en el código.
 

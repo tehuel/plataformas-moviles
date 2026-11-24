@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Demo: Conexión con API (Lorem Picsum)</title>
+</head>
+<body class="container py-5" style="max-width: 640px;">
+    <h1 class="h3 mb-3">Ejemplo de Conexión con API</h1>
+
+    <button id="btnCargar" class="btn btn-primary mb-4">
+        Obtener imagen
+    </button>
+
+    <div id="resultado"></div>
+
+    <script>
+        async function obtenerImagen(id) {
+            const respuesta = await fetch(`https://picsum.photos/id/${id}/info`);
+            const datos = await respuesta.json();
+            console.log(datos);
+            return datos;
+        }
+
+        function mostrarImagen(datos) {
+            const contenedor = document.querySelector("#resultado");
+            contenedor.textContent = "";
+
+            const img = document.createElement("img");
+            img.src = `https://picsum.photos/id/${datos.id}/600/400`;
+            img.alt = `Foto de ${datos.author}`;
+            img.className = "img-fluid rounded mb-2";
+
+            const autor = document.createElement("p");
+            autor.className = "text-muted";
+            autor.textContent = `Autor: ${datos.author}`;
+
+            contenedor.append(img, autor);
+        }
+
+        document.querySelector("#btnCargar").addEventListener("click", async () => {
+            const datos = await obtenerImagen(0);
+            mostrarImagen(datos);
+        });
+    </script>
+</body>
+</html>

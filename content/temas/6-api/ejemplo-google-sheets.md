@@ -80,8 +80,11 @@ async function obtenerPlanetas() {
 }
 ```
 
+## Demo interactiva
+
 Podemos ver un ejemplo completo en funcionamiento que genera una tabla y permite filtrar por texto en tiempo real:
-👉 [Ver demo de API con Sheets](/api-sheets.html)
+
+[Ver demo: API con Google Sheets](/api-sheets.html)
 
 ---
 

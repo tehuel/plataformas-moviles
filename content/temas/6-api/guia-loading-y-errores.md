@@ -102,11 +102,11 @@ async function cargarRecurso(url) {
 >
 > `fetch()` solo entra al `catch` si falla la red; si el servidor responde `404` o `500`, debemos lanzar el error manualmente revisando `respuesta.ok`.
 
-## 3. Demo interactiva (PokéAPI)
+## 3. Demo interactiva
 
 Podés probar el patrón completo en funcionamiento (e inspeccionar el código fuente con `Ctrl + U` o desde DevTools):
 
-👉 [Ver demo de Loading y Manejo de Errores](/demo-loading-errores.html)
+[Ver demo: Fetch con estados loading y error](/demo-loading-errores.html)
 
 ## Referencias
 
