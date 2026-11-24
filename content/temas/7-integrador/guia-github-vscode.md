@@ -7,7 +7,7 @@ opcional: true
 
 En los primeros trabajos prácticos subíamos archivos manualmente desde la web de GitHub. Para el **Trabajo Integrador en equipo**, trabajar directamente desde **Visual Studio Code** permite editar cómodamente, sincronizar cambios con el resto del grupo y mantener el historial ordenado sin pisarse archivos.
 
-> **Requisitos previos:** tener instalado [Git](https://git-scm.com/downloads) en la computadora y una cuenta de GitHub (ver [1.2: Git, GitHub y GitHub Pages](/temas/1-web/2-github/)).
+> **Requisitos previos:** tener instalado [Git](https://git-scm.com/downloads) en la computadora y una cuenta de GitHub (ver [1.3: Git, GitHub y GitHub Pages](/temas/1-web/2-github/)).
 
 ## 1. Clonar el repositorio del equipo
 

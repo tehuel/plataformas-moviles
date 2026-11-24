@@ -16,11 +16,13 @@ Con la **plataforma web** no necesitamos trazar esa línea: no separamos "móvil
 <details>
 <summary>Esquema de la unidad</summary>
 
-- **La Plataforma Web y Diagnóstico**
+- **La Plataforma Web**
   - No separación de plataformas: qué es una plataforma móvil y por qué usar tecnologías web
-  - Cómo funciona un navegador y protocolo HTTP
-  - Historia de los navegadores y problemas de los monopolios
+  - Navegadores, historia y problemas de los monopolios
   - Estándares y especificaciones
+- **Protocolo HTTP y Diagnóstico**
+  - Por debajo solo viaja texto: solicitud y respuesta HTTP
+  - Cómo se comunican navegador, DNS y servidor
   - Diagnóstico inicial *(actividad en clase)*
 - **Git, GitHub y GitHub Pages**
   - Git vs. GitHub

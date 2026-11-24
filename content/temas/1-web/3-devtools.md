@@ -1,5 +1,5 @@
 ---
-title: "1.3: Herramientas de desarrollo (DevTools)"
+title: "1.4: Herramientas de desarrollo (DevTools)"
 weight: 30
 tipo: "apunte"
 opcional: false

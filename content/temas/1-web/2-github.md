@@ -1,5 +1,5 @@
 ---
-title: "1.2: Git, GitHub y GitHub Pages"
+title: "1.3: Git, GitHub y GitHub Pages"
 weight: 20
 tipo: "apunte"
 opcional: false
