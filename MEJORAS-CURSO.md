@@ -1,6 +1,6 @@
 # Pendientes
 
-- [ ] **Bootstrap: componentes y utilidades** (`3-css/3-bootstrap-componentes.md`): sumar `Navbar`, formularios, `Spinner`, `Alert` y utilidades (`m-*`, `p-*`, `gap-*`, `d-flex`, `img-fluid`); mover `Carousel` a `<details>`.
+- [x] **Bootstrap: componentes y utilidades** (`3-css/3-bootstrap-componentes.md`): sumar `Navbar`, formularios, `Spinner`, `Alert` y utilidades (`m-*`, `p-*`, `gap-*`, `d-flex`, `img-fluid`); mover `Carousel` a `<details>`.
 - [ ] **CSS: Box Model** (`3-css/1-sintaxis-y-selectores.md`): sumar explicación breve + diagrama `goat` de `margin`, `padding`, `border` y `content`.
 - [ ] **JS: fundamentos y archivos externos** (`4-js/1-sintaxis-y-funciones.md`, `4-js/2-listas.md`): sumar `const`, `null`/`undefined`, `===`, *template strings*, `camelCase` y cómo separar código en `<script src="app.js">`.
 - [ ] **DOM: unificar `textContent` y `append()`** (`5-dom/1-dom-y-eventos.md`).
