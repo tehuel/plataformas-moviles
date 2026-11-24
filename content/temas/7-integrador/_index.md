@@ -36,7 +36,7 @@ Dentro de los requisitos técnicos que debe cumplir el proyecto se espera:
 
 Queda fuera del alcance:
 
-- Desarrollar un backend o una API propia (salvo que ya exista y se acuerde con los docentes). Si necesitan publicar datos propios sin armar un servidor, pueden usar la [Guía: Usar Google Sheets como API](/temas/6-api/ejemplo-google-sheets/).
+- Desarrollar un backend o una API propia (salvo que ya exista y se acuerde con los docentes). Si necesitan publicar datos propios sin armar un servidor, pueden usar la guía [Usar Google Sheets como API](/temas/6-api/guia-google-sheets/).
 - Implementar lógica muy compleja.
 
 ## Seguimiento

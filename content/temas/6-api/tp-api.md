@@ -22,7 +22,7 @@ Construir una aplicación web con HTML, CSS (Bootstrap) y JavaScript que consuma
    - Categoría o grupo (`grupo`) y/o badges con los tipos de comida (`tipo`)
    - Botón para ver más información / detalle.
 2. **Filtro por categoría (`grupo`)**: incluir botones o un menú de selección para filtrar el listado según su grupo (`salados`, `dulces`, `bebidas`) o ver todas las comidas.
-3. **Detalle**: al hacer clic en el botón de una comida, consultar su endpoint específico por ID (`/comidas/{id}`) y mostrar su información completa en un **Modal** o panel lateral (**Offcanvas**) de Bootstrap (ver [guía de modales con Bootstrap](/temas/5-dom/4-ejemplo-modal/)):
+3. **Detalle**: al hacer clic en el botón de una comida, consultar su endpoint específico por ID (`/comidas/{id}`) y mostrar su información completa en un **Modal** o panel lateral (**Offcanvas**) de Bootstrap (ver [guía de modales con Bootstrap](/temas/5-dom/guia-modal/)):
    - Nombre (`nombre`)
    - Imagen destacada (`imagen`)
    - Descripción (`descripcion`)
