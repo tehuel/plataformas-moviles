@@ -5,17 +5,16 @@ tipo: "apunte"
 opcional: false
 ---
 
-**Git** es un sistema de control de versiones distribuido (DVCS, por sus siglas en inglés) diseñado para rastrear los cambios en el código fuente durante el desarrollo de software. Fue creado por Linus Torvalds en 2005 para gestionar el desarrollo del kernel de Linux. Git permite a los desarrolladores trabajar en un mismo proyecto de forma colaborativa, manteniendo un historial de cambios y versiones de archivos.
+Cuando desarrollamos un proyecto necesitamos guardar el historial de cambios, evitar perder versiones anteriores, trabajar en equipo y publicar el resultado online. Para eso usamos **Git** y **GitHub**.
 
-**GitHub** es una plataforma en línea que proporciona un servicio de alojamiento para proyectos de desarrollo de software, permitiendo colaborar, compartir y trabajar en proyectos de software de código abierto y privado. Existen otras plataformas similares como GitLab, Bitbucket, Codeberg, Gogs, etc.
+- **Git** es un sistema de control de versiones: registra el historial de cambios en nuestros archivos y permite volver atrás o combinar trabajo entre varias personas.
+- **GitHub** es una plataforma en línea que aloja proyectos con Git y suma herramientas de colaboración y publicación (existen alternativas similares como GitLab, Bitbucket o Codeberg).
 
-Entonces, ¿son lo mismo Git y GitHub?
-
-Git es el sistema de control de versiones, mientras que GitHub es una plataforma que aprovecha las capacidades de Git para ofrecer una gama de herramientas adicionales para el desarrollo de software colaborativo.
+En resumen: **Git** es la herramienta que versiona el código; **GitHub** es el servicio web donde alojamos esos repositorios.
 
 ## Usuario en GitHub
 
-Para crear un usuario en GitHub deberemos dirigirnos a la opción de `Sign in` (situada en el extremo superior izquierdo del sitio), para luego clickear en `Create an account` y completar el formulario.
+Para crear una cuenta en GitHub ingresamos a [github.com](https://github.com/), hacemos clic en `Sign up` (esquina superior derecha) y completamos el formulario.
 
 ## Repositorio de Entregas
 

@@ -5,40 +5,9 @@ tipo: "apunte"
 opcional: false
 ---
 
-## Plataformas Móviles
-
-¿Cómo definimos qué es y qué no es una plataforma móvil?
-
-¿Cómo clasificamos celulares y computadoras? ¿Qué criterio podemos utilizar?
-
-> Clasificar se define en el diccionario de la Real Academia Española como “disponer por clases algo”, o sea, organizar y dividir un conjunto de elementos según un criterio.
-
-No podemos clasificar smartphones y computadoras de una manera absoluta, sin importar el criterio que usemos, ni queremos hacer esa separación. Hacer aplicaciones separadas implica más trabajo y requiere un lenguaje y una tecnología diferente para cada sistema operativo:
-
-- Windows
-	- C, C++
-	- C#
-	- DirectX, OpenGL
-- Linux
-	- C, C++
-	- OpenGL
-- macOS
-	- Xcode
-	- Swift, SwiftUI
-	- Metal
-- Android
-	- Android Studio
-	- Java
-	- Kotlin
-- iOS
-	- Xcode
-	- Swift, SwiftUI
-
-Por eso elegimos la **plataforma web** para desarrollar nuestras aplicaciones: no nos importa distinguir "móvil" de "no móvil", sino adaptarnos a las características de cada dispositivo. Además funciona en todas las plataformas —antiguas, actuales y futuras— y es completamente abierta, basada en especificaciones.
+Para empezar a trabajar con la plataforma web es necesario entender el proceso que permite su funcionamiento: qué hace un navegador, cómo viaja la información por HTTP y por qué importan los estándares abiertos.
 
 ## Cómo funciona un navegador
-
-Para empezar a trabajar con la plataforma web es necesario entender el proceso que permite su funcionamiento.
 
 ¿Qué pasa cuando accedemos desde un navegador a un sitio web?
 
@@ -48,17 +17,35 @@ Para empezar a trabajar con la plataforma web es necesario entender el proceso q
 - El servidor web responde la consulta HTTP con el contenido del sitio, generalmente en HTML.
 - El navegador procesa, interpreta y muestra ese contenido.
 
+```goat
+.-----------.            .-----.            .----------.
+| Navegador |            | DNS |            | Servidor |
+'-----+-----'            '--+--'            '----+-----'
+      |   1. ¿IP de URL?    |                    |
+      |-------------------->|                    |
+      |                     |                    |
+      |   2. Devuelve IP    |                    |
+      |<--------------------|                    |
+      |                                          |
+      |         3. Solicitud HTTP (GET)          |
+      |----------------------------------------->|
+      |                                          |
+      |         4. Respuesta HTTP (HTML)         |
+      |<-----------------------------------------|
+      |                                          |
+```
+
 Este proceso se puede ver tanto en navegadores de hace 30 años como en navegadores actuales.
 
 ## Protocolo HTTP
 
-HTTP, que significa Protocolo de Transferencia de Hipertexto (*Hypertext Transfer Protocol* en inglés), es un protocolo de comunicación utilizado para la transferencia de datos en la web.
+HTTP, que significa Protocolo de Transferencia de Hipertexto (*Hypertext Transfer Protocol* en inglés), es el protocolo de comunicación utilizado para transferir datos en la web.
 
-- Cliente y Servidor
-- Solicitud y Respuesta
-- Métodos HTTP
-- Códigos de Estados
-- "Sin Estado" (*stateless*)
+- **Cliente y Servidor:** el navegador (cliente) inicia la comunicación y el servidor web responde con el recurso pedido.
+- **Solicitud y Respuesta:** cada intercambio tiene un pedido (*request*) con lo que se solicita y una respuesta (*response*) con el resultado.
+- **Métodos HTTP:** indican qué acción quiere hacer el cliente (por ejemplo, `GET` para pedir datos o `POST` para enviarlos).
+- **Códigos de Estado:** números que resumen cómo salió el pedido (por ejemplo, `200` OK, `404` no encontrado, `500` error del servidor).
+- **"Sin Estado" (*stateless*):** cada pedido es independiente; el servidor no recuerda automáticamente los pedidos anteriores.
 
 ## Historia y Monopolios
 

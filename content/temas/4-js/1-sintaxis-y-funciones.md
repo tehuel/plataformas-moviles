@@ -5,23 +5,25 @@ tipo: "apunte"
 opcional: false
 ---
 
+Para que una página deje de ser un documento estático y pueda calcular, decidir y manejar datos necesitamos un lenguaje de programación. **JavaScript** es el único lenguaje que corre de forma nativa en el navegador.
+
 ## Entornos de JavaScript
 
 ### Stack de aplicaciones
 
-- fullstack
-- frontend
-- backend
+- **Frontend:** código que se ejecuta en el navegador del usuario (interfaz e interacción).
+- **Backend:** código que se ejecuta en un servidor (lógica de negocio, base de datos, autenticación).
+- **Fullstack:** desarrollo que abarca tanto frontend como backend.
 
 ### Ejecución
 
-- compilado
-- interpretado
+- **Compilado:** el código fuente se traduce antes de ejecutarse a un archivo binario (ej. C, C++, Go).
+- **Interpretado:** un motor lee y ejecuta el código en tiempo de ejecución, como hace el navegador con JavaScript.
 
 ### Tipado
 
-- tipado estático
-- tipado dinámico
+- **Tipado estático:** cada variable tiene un tipo fijo declarado de antemano (ej. Java, C#).
+- **Tipado dinámico:** una misma variable puede guardar valores de distintos tipos a lo largo del programa (como en JavaScript).
 
 ## Tipos de Datos (Primitivos)
 
@@ -30,11 +32,11 @@ opcional: false
 - booleanos
 
 ```js
-let MiVariable;
-MiVariable = 1;
-MiVariable = 1.234;
-MiVariable = "Hola";
-MiVariable = true;
+let miVariable;
+miVariable = 1;
+miVariable = 1.234;
+miVariable = "Hola";
+miVariable = true;
 ```
 
 ## Condicionales

@@ -5,6 +5,8 @@ tipo: "apunte"
 opcional: false
 ---
 
+Una misma página web se abre en celulares, tablets y monitores grandes. En lugar de diseñar un sitio distinto para cada dispositivo, adaptamos la disposición del contenido según el ancho disponible.
+
 ## Diseño Responsivo y Media Queries
 
 El **diseño responsivo** (*responsive design*) busca que un mismo sitio web se adapte y se vea bien en distintos tamaños de pantalla: celulares, tablets y computadoras de escritorio.

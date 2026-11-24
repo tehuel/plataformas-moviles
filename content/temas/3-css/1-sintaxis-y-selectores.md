@@ -5,11 +5,13 @@ tipo: "apunte"
 opcional: false
 ---
 
+Para controlar cómo se ve una página sin mezclar el diseño dentro del HTML usamos **CSS** (*Cascading Style Sheets*). El primer desafío es conectar ambos lenguajes e indicar con precisión a qué elementos aplicar cada estilo.
+
 ## Puesta en Marcha
 
-Vimos distintas maneras de incluir CSS en un archivo HTML:
+Existen distintas maneras de incluir CSS en un archivo HTML:
 
-- Usando una etiqueta `<link>` dentro del `<head>` de un documento HTML.
+- Usando una etiqueta `<link>` dentro del `<head>` de un documento HTML (indicando la [ruta](/temas/2-html/2-rutas/) al archivo `.css`).
 - Usando una etiqueta `<style>` dentro del `<head>` o del `<body>` de un documento HTML.
 - Agregando un atributo `style=""` a una etiqueta HTML directamente; esto se conoce como estilo *inline* (en línea).
 

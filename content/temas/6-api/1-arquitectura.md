@@ -5,6 +5,8 @@ tipo: "apunte"
 opcional: false
 ---
 
+Cuando los datos de una aplicación viven fuera de nuestro código —en otro servidor o servicio— necesitamos reglas claras para que dos sistemas distintos puedan comunicarse.
+
 ## Interfaces
 
 Empezamos desde una visión general, definiendo a las **interfaces** como las "reglas" o formas de interactuar y comunicarse con un sistema o partes de un sistema. 

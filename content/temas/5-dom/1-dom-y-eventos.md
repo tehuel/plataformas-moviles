@@ -5,7 +5,7 @@ tipo: "apunte"
 opcional: false
 ---
 
-Vimos distintas operaciones que podemos realizar conectando con el *Modelo de Objetos del Documento* (DOM, por sus siglas en inglés). [Referencia en MDN](https://developer.mozilla.org/es/docs/Web/API/Document_object_model/Using_the_Document_Object_Model)
+Para que nuestro código JavaScript pueda leer, modificar y reaccionar a lo que pasa en la página HTML necesitamos conectarnos con el *Modelo de Objetos del Documento* (**DOM**). [Referencia en MDN](https://developer.mozilla.org/es/docs/Web/API/Document_object_model/Using_the_Document_Object_Model)
 
 ## El DOM como API del navegador
 
@@ -57,7 +57,7 @@ let elementoHijo = elementoPadre.querySelector('p.hijo');
 Una vez seleccionado un elemento, podemos leer o modificar sus propiedades y contenido. Para conocer todos los atributos y métodos disponibles, se puede consultar la [documentación de `Element` en MDN](https://developer.mozilla.org/es/docs/Web/API/Element).
 
 Algunas posibilidades frecuentes:
-- `innerText`: texto visible del elemento.
+- `textContent`: texto del elemento (preferido para leer y escribir texto plano).
 - `classList`: agregar, quitar o alternar clases CSS (`add`, `remove`, `toggle`).
 - `style`: modificar estilos inline desde JavaScript.
 - `disabled`: habilitar o deshabilitar botones y controles de formulario.

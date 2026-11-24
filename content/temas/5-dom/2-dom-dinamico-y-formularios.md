@@ -5,6 +5,8 @@ tipo: "apunte"
 opcional: false
 ---
 
+Hasta acá modificamos elementos que ya existían en el HTML. Cuando el contenido depende de datos o de lo que escribe el usuario en un formulario, necesitamos crear, insertar y eliminar elementos desde JavaScript.
+
 ## Crear, Mostrar y Eliminar Elementos
 
 ### Crear elementos

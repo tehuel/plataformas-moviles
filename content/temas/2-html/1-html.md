@@ -5,7 +5,7 @@ tipo: "apunte"
 opcional: false
 ---
 
-HTML, que significa "Lenguaje de Marcado de Hipertexto" (en inglés *Hypertext Markup Language*), es el estándar fundamental para definir el contenido y la estructura de una página web.
+Un archivo de texto plano no le alcanza al navegador para saber qué parte es un título, qué es un enlace o dónde va una imagen. Para describir la estructura y el significado de una página web usamos **HTML** (*Hypertext Markup Language*, Lenguaje de Marcado de Hipertexto).
 
 La esencia de HTML es el "marcado" de elementos mediante **etiquetas** encerradas entre corchetes angulares (`<>`). Cada etiqueta representa un tipo de contenido o estructura y puede contener **atributos** que aportan información adicional.
 
