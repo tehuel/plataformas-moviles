@@ -24,8 +24,8 @@
 
 			{{ $esUnidadTp := eq $unidad.Params.tipo "tp" }}
 			{{ if or (gt (len $items) 0) $esUnidadTp }}
-				<section class="my-4">
-					<h2 class="h4 text-muted border-bottom pb-2 mb-3">{{ $unidad.Title }}</h2>
+				<section>
+					<h2 class="mt-5 mb-3">{{ $unidad.Title }}</h2>
 					{{ range $items }}
 						<h3 class="h4 mb-3">
 							<a href="{{ .RelPermalink }}">{{ .Title }}</a>

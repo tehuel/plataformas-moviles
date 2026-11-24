@@ -1,0 +1,7 @@
+{{- $class := "" -}}
+{{- if eq .Level 2 -}}
+  {{- $class = "mt-5 mb-3" -}}
+{{- else if ge .Level 3 -}}
+  {{- $class = "mt-4 mb-2" -}}
+{{- end -}}
+<h{{ .Level }} id="{{ .Anchor }}"{{ with $class }} class="{{ . }}"{{ end }}>{{ .Text }}</h{{ .Level }}>
