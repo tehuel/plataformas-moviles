@@ -5,62 +5,87 @@ tipo: "apunte"
 opcional: false
 ---
 
-Los objetos son estructuras que podemos definir para agrupar valores correspondientes a una entidad.
+Una lista guarda valores por posición, pero cuando queremos describir una misma entidad con varios datos distintos (por ejemplo, nombre, apellido y edad) conviene identificar cada dato por nombre. Para eso usamos **objetos**.
 
-Los objetos se componen de propiedades con sus respectivos valores. Estas propiedades proporcionan información sobre el objeto.
+Un objeto agrupa pares de **propiedad** (clave) y **valor** entre llaves `{}`.
 
-## Declaración y creación de Objetos
+## Crear un objeto
 
 ```js
-let alumno = {
-    nombre: "Juan",
-    apellido: "Pérez",
-    "edad": 18,
-    "Un.Campo.Apodo": "Jota Pe",
+let personaje = {
+    nombre: "Mario",
+    oficio: "Fontanero",
+    vidas: 3,
+    tieneEstrella: false,
 };
 
 let objetoVacio = {};
 ```
 
-## Acceso a propiedades
+Cada propiedad puede guardar distintos tipos de datos primitivos: texto (`string`), números (`number`) o valores lógicos (`boolean`).
+
+## Leer propiedades
+
+Para acceder al valor de una propiedad usamos la **sintaxis de punto** (`objeto.propiedad`):
 
 ```js
-// acceso por sintaxis de punto
-alumno.edad;
-
-// acceso por sintaxis de corchetes
-alumno["edad"]
-alumno["Un.Campo.Apodo"]
-
-// el acceso por corchetes se puede usar para acceder a campos con nombres calculados
-let campoImportante = "nombre";
-alumno[campoImportante]
-campoImportante = "apellido";
-alumno[campoImportante]
+personaje.nombre;        // "Mario"
+personaje.vidas;         // 3
+personaje.tieneEstrella; // false
+personaje.hermano;       // undefined (la propiedad no existe todavía)
 ```
 
-## Asignación de valores
+## Modificar y agregar propiedades
+
+Con la misma sintaxis de punto podemos **cambiar** el valor de una propiedad existente o **agregar** una nueva:
 
 ```js
-// sintaxis de punto
-alumno.edad = 19;
+// Modificar una propiedad existente
+personaje.vidas = 4;
 
-// sintaxis de corchetes
-alumno["edad"] = 18;
-alumno["Un.Campo.Apodo"] = "Juampi";
+// Agregar una propiedad nueva
+personaje.hermano = "Luigi";
+
+personaje.vidas;   // 4
+personaje.hermano; // "Luigi"
 ```
 
-## Tipos de valores en un objeto
+---
+
+## Detalles adicionales
+
+<details>
+    <summary>Acceso con corchetes (<code>[]</code>) y claves dinámicas</summary>
+
+También se puede leer o escribir una propiedad usando corchetes con el nombre entre comillas. Es útil cuando el nombre de la propiedad viene guardado en una variable o contiene espacios/caracteres especiales:
 
 ```js
-let objetoConDatosDeDistintosTipos = {
-    unValorBooleano: true,
-    unValorNumerico: 2,
-    unValorString: "aaaaa",
-    unValorLista: [],
-    unValorObjeto: {},
-}
+personaje["nombre"]; // "Mario"
+
+// Usando el nombre de la propiedad desde una variable
+let campo = "oficio";
+personaje[campo]; // "Fontanero"
+
+// Claves con espacios o puntos (solo se pueden acceder con corchetes)
+let ficha = {
+    "nombre completo": "Mario Bros",
+};
+ficha["nombre completo"]; // "Mario Bros"
 ```
+
+</details>
+
+<details>
+    <summary>Eliminar una propiedad (<code>delete</code>)</summary>
+
+Si necesitamos quitar una propiedad de un objeto, podemos usar el operador `delete`:
+
+```js
+delete personaje.hermano;
+personaje.hermano; // undefined
+```
+
+</details>
 
 ## Referencias
 
