@@ -60,8 +60,6 @@ HTTP, que significa Protocolo de Transferencia de Hipertexto (*Hypertext Transfe
 - Códigos de Estados
 - "Sin Estado" (*stateless*)
 
-Más adelante profundizamos cómo usar HTTP desde JavaScript en [6.3: API HTTP](/temas/6-api/3-api-http/).
-
 ## Historia y Monopolios
 
 Recorremos la historia de los navegadores y las problemáticas que puede tener un monopolio en ese territorio:
@@ -106,3 +104,9 @@ Todas las tecnologías que componen la web están definidas por estándares, y e
 [Fuente](https://vemployed.com/tamanos-del-papel/)
 
 </details>
+
+## Referencias
+
+- [MDN — Cómo funciona la Web](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/How_the_Web_works)
+- [MDN — Generalidades del protocolo HTTP](https://developer.mozilla.org/es/docs/Web/HTTP/Overview)
+- [W3C — Estándares Web](https://www.w3.org/standards/)

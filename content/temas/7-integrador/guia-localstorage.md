@@ -96,7 +96,7 @@ Es muy útil para depurar si un dato se guardó mal o para probar cómo se compo
 
 ---
 
-## Para profundizar
+## Referencias
 
 - [MDN: `Window.localStorage` (en español)](https://developer.mozilla.org/es/docs/Web/API/Window/localStorage)
 - [MDN: Usando la API de Almacenamiento Web (en español)](https://developer.mozilla.org/es/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API)

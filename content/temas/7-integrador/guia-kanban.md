@@ -75,7 +75,7 @@ Si surgen muchas ideas o mejoras opcionales ("modo oscuro", "guardar favoritos",
 
 ---
 
-## Para profundizar
+## Referencias
 
 - [Atlassian: ¿Qué es Kanban? (guía completa en español)](https://www.atlassian.com/es/agile/kanban)
 - [Atlassian: Tableros Kanban — componentes y buenas prácticas](https://www.atlassian.com/es/agile/kanban/boards)

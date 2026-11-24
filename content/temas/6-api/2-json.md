@@ -129,3 +129,9 @@ console.log(JSON.stringify(pokemon, null, 2));
 Los navegadores (como Firefox) también muestran el JSON formateado al abrir directamente la URL de una API.
 
 </details>
+
+## Referencias
+
+- [JSON.org — Introducción a JSON](https://www.json.org/json-es.html)
+- [MDN — Trabajando con JSON](https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON)
+- [MDN — Objeto JSON (parse / stringify)](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON)

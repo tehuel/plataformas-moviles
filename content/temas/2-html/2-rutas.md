@@ -82,3 +82,9 @@ protocolo    dominio                   ruta                 parámetros  ancla
 - **Ancla o fragmento (`#seccion-2`):** apunta a un elemento con ese `id` dentro de la misma página.
 
 </details>
+
+## Referencias
+
+- [MDN — ¿Qué es una URL?](https://developer.mozilla.org/es/docs/Learn/Common_questions/Web_mechanics/What_is_a_URL)
+- [MDN — Trabajar con archivos (rutas relativas)](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/Dealing_with_files)
+- [MDN — Elemento <a>](https://developer.mozilla.org/es/docs/Web/HTML/Element/a)

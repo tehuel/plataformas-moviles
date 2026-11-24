@@ -74,3 +74,7 @@ function abrirDetalle(titulo, descripcion) {
   modal.show();
 }
 ```
+
+## Referencias
+
+- [Bootstrap 5.3 — Modal](https://getbootstrap.com/docs/5.3/components/modal/)

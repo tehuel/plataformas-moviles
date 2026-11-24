@@ -11,7 +11,7 @@ Vimos distintas operaciones que podemos realizar conectando con el *Modelo de Ob
 
 Una **API** (*Application Programming Interface*) es un conjunto de reglas y funciones que permite que un programa se comunique con otro. El navegador expone varias APIs para que nuestro código JavaScript interactúe con la página; una de las más importantes es el **DOM** (*Document Object Model*).
 
-A través del DOM, el navegador representa el documento HTML como objetos y métodos que podemos leer y modificar desde JavaScript. En [6.1: Arquitectura](/temas/6-api/1-arquitectura/) ampliamos el concepto general de interfaces y APIs para comunicarnos con servidores externos.
+A través del DOM, el navegador representa el documento HTML como objetos y métodos que podemos leer y modificar desde JavaScript.
 
 ## Organización en Árbol
 
@@ -125,3 +125,10 @@ document.getElementsByName('nombre');
 ```
 
 </details>
+
+## Referencias
+
+- [MDN — Uso del Modelo de Objetos del Documento (DOM)](https://developer.mozilla.org/es/docs/Web/API/Document_object_model/Using_the_Document_Object_Model)
+- [MDN — document.querySelector()](https://developer.mozilla.org/es/docs/Web/API/Document/querySelector)
+- [MDN — Node.textContent](https://developer.mozilla.org/es/docs/Web/API/Node/textContent)
+- [MDN — Element.classList](https://developer.mozilla.org/es/docs/Web/API/Element/classList)

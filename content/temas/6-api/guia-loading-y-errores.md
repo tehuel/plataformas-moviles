@@ -114,3 +114,5 @@ Podés probar el patrón completo en funcionamiento (e inspeccionar el código f
 - [MDN — `Response.ok`](https://developer.mozilla.org/es/docs/Web/API/Response/ok)
 - [MDN — `try...catch...finally`](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/try...catch)
 - [MDN — `throw`](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/throw)
+- [Bootstrap 5.3 — Alerts](https://getbootstrap.com/docs/5.3/components/alerts/)
+- [Bootstrap 5.3 — Spinners](https://getbootstrap.com/docs/5.3/components/spinners/)

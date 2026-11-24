@@ -89,7 +89,7 @@ Los botones de VS Code ejecutan por detrás los comandos estándar de Git:
 
 ---
 
-## Para profundizar
+## Referencias
 
 - [Using Git source control in VS Code (Documentación oficial)](https://code.visualstudio.com/docs/sourcecontrol/overview)
 - [Working with GitHub in VS Code (Documentación oficial)](https://code.visualstudio.com/docs/sourcecontrol/github)

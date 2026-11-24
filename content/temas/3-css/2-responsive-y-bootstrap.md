@@ -226,3 +226,10 @@ Bootstrap es solo una de las opciones disponibles dentro del ecosistema CSS:
 - **LaTeX.css** (estilo documento académico) — [sitio oficial](https://latex.vercel.app/)
 
 </details>
+
+## Referencias
+
+- [MDN — Diseño responsivo](https://developer.mozilla.org/es/docs/Learn/CSS/CSS_layout/Responsive_Design)
+- [MDN — Uso de Media Queries](https://developer.mozilla.org/es/docs/Web/CSS/CSS_media_queries/Using_media_queries)
+- [Bootstrap 5.3 — Grid system](https://getbootstrap.com/docs/5.3/layout/grid/)
+- [Bootstrap 5.3 — Breakpoints](https://getbootstrap.com/docs/5.3/layout/breakpoints/)

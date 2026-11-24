@@ -89,7 +89,7 @@ Para más detalles se puede consultar la documentación de [Combinadores de CSS]
 
 Existen selectores que trabajan sobre otros selectores, para funcionar en casos y estados específicos.
 
-Por ejemplo, `:hover` para cuando el puntero está encima, `:visited` para enlaces ya visitados o pseudoclases de posición para el primer y último elemento; hay [muchas más](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes).
+Por ejemplo, `:hover` para cuando el puntero está encima, `:visited` para enlaces ya visitados o pseudoclases de posición para el primer y último elemento; hay [muchas más](https://developer.mozilla.org/es/docs/Web/CSS/Pseudo-classes).
 
 ## Cascada y Especificidad
 
@@ -127,3 +127,10 @@ Cuando se combinan múltiples selectores (como `div p.resaltado`), la especifici
 Para practicar el cálculo de forma visual existe el sitio [Batificity](http://batificity.com/).
 
 </details>
+
+## Referencias
+
+- [MDN — Selectores CSS](https://developer.mozilla.org/es/docs/Learn/CSS/Building_blocks/Selectors)
+- [MDN — Cascada y herencia](https://developer.mozilla.org/es/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance)
+- [MDN — Especificidad](https://developer.mozilla.org/es/docs/Web/CSS/Specificity)
+- [MDN — El modelo de caja (Box Model)](https://developer.mozilla.org/es/docs/Learn/CSS/Building_blocks/The_box_model)

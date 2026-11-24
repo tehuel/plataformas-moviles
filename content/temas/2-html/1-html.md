@@ -70,7 +70,7 @@ html
         └── img
 ```
 
-Entender el HTML como un árbol es clave para el resto del curso: los selectores de CSS recorren estas relaciones de parentesco en [Unidad 3](/temas/3-css/), y JavaScript manipula este mismo árbol a través del DOM en [Unidad 5](/temas/5-dom/1-dom-y-eventos/).
+Entender el HTML como un árbol ayuda a estructurar bien el documento y a respetar el anidamiento correcto de las etiquetas.
 
 ## Familias de Etiquetas
 
@@ -151,10 +151,6 @@ Al escribir HTML incorporamos criterios básicos desde la base:
 - **Enlaces y botones descriptivos:** evitar textos genéricos como "clic acá" y preferir textos que indiquen qué hace o adónde lleva el enlace.
 - **Navegación por teclado y contraste:** asegurarse de que las acciones se puedan recorrer con `Tab` y que el texto sea legible frente al fondo.
 
-Referencias:
-- [Accesibilidad en MDN](https://developer.mozilla.org/es/docs/Web/Accessibility)
-- [Pautas de Accesibilidad para el Contenido Web (WCAG) - W3C](https://www.w3.org/WAI/standards-guidelines/wcag/es)
-
 ---
 
 ## Detalles adicionales
@@ -174,3 +170,11 @@ Además de las familias principales, HTML incluye etiquetas más específicas pa
 - `<abbr>`: Define abreviaciones o acrónimos, permitiendo mostrar su significado completo en el atributo `title`.
 
 </details>
+
+## Referencias
+
+- [MDN — Conceptos básicos de HTML](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/HTML_basics)
+- [MDN — Referencia de elementos HTML](https://developer.mozilla.org/es/docs/Web/HTML/Element)
+- [MDN — Tu primer formulario HTML](https://developer.mozilla.org/es/docs/Learn/Forms/Your_first_form)
+- [MDN — Accesibilidad web](https://developer.mozilla.org/es/docs/Web/Accessibility)
+- [W3C — Pautas WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/es)

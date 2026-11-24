@@ -289,3 +289,10 @@ Por seguridad, el navegador solo permite que una página haga pedidos a una API 
 No es un error de nuestro código: es una configuración de la API. Las APIs públicas pensadas para usarse desde el navegador (como PokéAPI o TheMealDB) lo permiten.
 
 </details>
+
+## Referencias
+
+- [MDN — Métodos de petición HTTP](https://developer.mozilla.org/es/docs/Web/HTTP/Methods)
+- [MDN — Códigos de estado HTTP](https://developer.mozilla.org/es/docs/Web/HTTP/Status)
+- [MDN — Usar la API Fetch](https://developer.mozilla.org/es/docs/Web/API/Fetch_API/Using_Fetch)
+- [MDN — async function](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/async_function)

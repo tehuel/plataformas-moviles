@@ -141,3 +141,9 @@ Otros componentes que usan `data-bs-*`:
 - **[Flex](https://getbootstrap.com/docs/5.3/utilities/flex/)**: utilidades de alineación (`d-flex`, `justify-content-between`, `align-items-center`, `gap-2`).
 
 </details>
+
+## Referencias
+
+- [Bootstrap 5.3 — Documentación oficial](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+- [Bootstrap 5.3 — Componentes](https://getbootstrap.com/docs/5.3/components/buttons/)
+- [Bootstrap 5.3 — Utilidades de espaciado](https://getbootstrap.com/docs/5.3/utilities/spacing/)

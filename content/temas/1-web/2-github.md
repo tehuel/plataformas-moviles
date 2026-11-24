@@ -32,3 +32,9 @@ Podemos crear un repositorio nuevo simplemente clickeando en el botón `New`, si
 GitHub nos permite hospedar sitios web desde un repositorio.
 
 Dentro de las configuraciones del repositorio está la opción `Pages`, que nos permitirá configurar esta funcionalidad, siempre y cuando el repo sea público.
+
+## Referencias
+
+- [GitHub Docs — Acerca de GitHub y Git](https://docs.github.com/es/get-started/start-your-journey/about-github-and-git)
+- [GitHub Docs — Inicio rápido para GitHub Pages](https://docs.github.com/es/pages/quickstart)
+- [Pro Git — Libro oficial en español](https://git-scm.com/book/es/v2)

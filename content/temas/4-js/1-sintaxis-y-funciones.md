@@ -90,3 +90,9 @@ A su vez, dentro de la caja solo deberíamos preocuparnos por procesar y transfo
 ![Diagrama de una función representada como máquina que transforma una entrada en una salida](/img/FunctionMachine.svg "Pensamos la función como una máquina")
 
 ![Diagrama de composición de funciones encadenadas](/img/FunctionMachinesComposition.svg "La salida de una máquina puede ser la entrada de otra")
+
+## Referencias
+
+- [MDN — Gramática y tipos](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Grammar_and_types)
+- [MDN — Bucles e iteración](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Loops_and_iteration)
+- [MDN — Funciones](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Functions)

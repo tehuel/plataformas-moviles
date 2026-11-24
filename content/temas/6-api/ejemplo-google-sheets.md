@@ -105,3 +105,8 @@ Al configurar el permiso como "Cualquier persona con el enlace - Lector", la hoj
 Usando este servicio intermedio, los cambios o ediciones realizados en la hoja de cálculo pueden tardar unos minutos en verse reflejados en el JSON debido al tiempo de caché del servidor.
 
 </details>
+
+## Referencias
+
+- [GitHub — benborgers/opensheet](https://github.com/benborgers/opensheet)
+- [MDN — Usar la API Fetch](https://developer.mozilla.org/es/docs/Web/API/Fetch_API/Using_Fetch)

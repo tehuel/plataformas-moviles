@@ -61,3 +61,8 @@ let objetoConDatosDeDistintosTipos = {
     unValorObjeto: {},
 }
 ```
+
+## Referencias
+
+- [MDN — Fundamentos de objetos en JavaScript](https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/Basics)
+- [MDN — Trabajando con objetos](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Working_with_objects)

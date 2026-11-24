@@ -142,3 +142,10 @@ const copiaProfunda = elementoPadre.cloneNode(true);
 ```
 
 </details>
+
+## Referencias
+
+- [MDN — document.createElement()](https://developer.mozilla.org/es/docs/Web/API/Document/createElement)
+- [MDN — Element.append()](https://developer.mozilla.org/es/docs/Web/API/Element/append)
+- [MDN — EventTarget.addEventListener()](https://developer.mozilla.org/es/docs/Web/API/EventTarget/addEventListener)
+- [MDN — Event.preventDefault()](https://developer.mozilla.org/es/docs/Web/API/Event/preventDefault)

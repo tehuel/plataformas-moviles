@@ -34,10 +34,9 @@ Muestra mensajes, advertencias y errores que ocurren al cargar o ejecutar una p�
 
 ## Pestaña Red (Network)
 
-Registra todos los pedidos HTTP que realiza la página: el documento HTML, hojas de estilo CSS, imágenes, scripts y consultas a APIs.
+Registra todos los pedidos HTTP que realiza la página: el documento HTML, hojas de estilo CSS, imágenes y scripts.
 
 - Permite ver si un archivo no se encontró (error `404`), cuánto tardó en cargar o qué datos devolvió un servidor.
-- La profundizamos al trabajar con APIs en [6.3: API HTTP](/temas/6-api/3-api-http/).
 
 ---
 
@@ -49,3 +48,9 @@ Registra todos los pedidos HTTP que realiza la página: el documento HTML, hojas
 Cualquier modificación que hagamos desde la pestaña **Elementos** o **Estilos** afecta únicamente a la copia cargada en la memoria del navegador. Al recargar la página (`F5`), los cambios desaparecen y el navegador vuelve a cargar los archivos originales.
 
 </details>
+
+## Referencias
+
+- [Chrome DevTools — Documentación oficial](https://developer.chrome.com/docs/devtools/)
+- [Chrome DevTools — Simular dispositivos móviles](https://developer.chrome.com/docs/devtools/device-mode/)
+- [MDN — Herramientas de desarrollo del navegador](https://developer.mozilla.org/es/docs/Learn/Common_questions/Tools_and_setup/What_are_browser_developer_tools)

@@ -98,8 +98,6 @@ Podés ver este patrón completo en funcionamiento (agregar, completar, eliminar
 
 [Ver demo: Lista de Tareas](/demo-tareas.html)
 
-> Este mismo patrón es el que usamos en [Unidad 6: APIs HTTP](/temas/6-api/): la única diferencia será que los datos iniciales llegan desde un `fetch()` en lugar de estar escritos en el código.
-
 ---
 
 ## Detalles adicionales
@@ -127,3 +125,8 @@ contenedor.addEventListener('click', (event) => {
 Esta técnica se llama **delegación de eventos** (*event delegation*) y es muy común en aplicaciones con listas muy grandes o código existente en internet.
 
 </details>
+
+## Referencias
+
+- [MDN — Introducción a los eventos](https://developer.mozilla.org/es/docs/Learn/JavaScript/Building_blocks/Events)
+- [MDN — HTMLElement.dataset (atributos data-*)](https://developer.mozilla.org/es/docs/Web/API/HTMLElement/dataset)

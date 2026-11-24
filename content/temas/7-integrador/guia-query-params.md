@@ -111,7 +111,7 @@ const url = `resultados.html?${params.toString()}`;
 
 ---
 
-## Para profundizar
+## Referencias
 
 - [Obtener Search Params desde JavaScript (tehuel.com.ar)](https://tehuel.com.ar/posts/search-params-js/)
 - [MDN: `URLSearchParams` (en español)](https://developer.mozilla.org/es/docs/Web/API/URLSearchParams)

@@ -24,7 +24,7 @@ Ejemplos de APIs:
 
 - APIs de Acceso al Hardware: Para poder acceder a los datos de sensores y dispositivos. Para prender un LED en Arduino, o conocer el porcentaje de batería restante en Android.
 - APIs del Sistema Operativo: Para interactuar de manera directa con el OS, dibujar ventanas, acceder a archivos y procesos.
-- APIs de una Plataforma: Para acceder a características de la plataforma. En la web tenemos el Canvas, el DOM, Audio, USB, etc.
+- APIs de una Plataforma: Para acceder a características de la plataforma. En la web tenemos el Canvas, [el DOM](/temas/5-dom/1-dom-y-eventos/#el-dom-como-api-del-navegador), Audio, USB, etc.
 
 ## APIs HTTP
 
@@ -89,3 +89,8 @@ La forma de organizar las aplicaciones fue cambiando con el tiempo:
 ![Comparativa visual entre una arquitectura monolítica y una arquitectura de microservicios](/img/monolito-microservicios.png "Comparativa entre arquitecturas monolítica y de microservicios")
 
 </details>
+
+## Referencias
+
+- [MDN — Introducción a las APIs web](https://developer.mozilla.org/es/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
+- [MDN — Arquitectura cliente-servidor](https://developer.mozilla.org/es/docs/Learn/Server-side/First_steps/Client-Server_overview)

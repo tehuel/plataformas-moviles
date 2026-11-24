@@ -93,3 +93,9 @@ console.log("Lista de alumnos actualizada: ", listaDeAlumnos);
 let nombreDelAlumno = listaDeAlumnos[1].nombre;
 let apellidoDelAlumno = listaDeAlumnos[1].apellido;
 ```
+
+## Referencias
+
+- [MDN — Array.prototype.find()](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Array/find)
+- [MDN — Array.prototype.filter()](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+- [MDN — Array.prototype.map()](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Array/map)

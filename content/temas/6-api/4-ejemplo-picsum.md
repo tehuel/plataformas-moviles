@@ -83,3 +83,8 @@ Podés probar el ejemplo completo en funcionamiento (e inspeccionar el HTML comp
 ---
 
 > Para sumar un spinner de carga y mostrar errores en pantalla si el pedido falla, ver la guía [Fetch con estados loading y error](/temas/6-api/guia-loading-y-errores/).
+
+## Referencias
+
+- [MDN — Usar la API Fetch](https://developer.mozilla.org/es/docs/Web/API/Fetch_API/Using_Fetch)
+- [MDN — Response.json()](https://developer.mozilla.org/es/docs/Web/API/Response/json)

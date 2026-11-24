@@ -16,7 +16,7 @@ Construir una aplicación web con HTML, CSS (Bootstrap) y JavaScript que consuma
 
 ## Requisitos
 
-1. **Listado de comidas**: mostrar una grilla de tarjetas responsivas usando el sistema de grillas y componentes Card de Bootstrap a partir de `GET /comidas`. Cada tarjeta debe incluir:
+1. **Listado de comidas**: mostrar una grilla de tarjetas responsivas usando el sistema de grillas y componentes Card de Bootstrap a partir de `GET /comidas` (se recomienda usar el patrón [Estado → Render](/temas/5-dom/3-estado-y-render/)). Cada tarjeta debe incluir:
    - Imagen (`imagen`)
    - Nombre (`nombre`)
    - Categoría o grupo (`grupo`) y/o badges con los tipos de comida (`tipo`)
