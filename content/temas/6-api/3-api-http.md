@@ -238,22 +238,41 @@ fetch("https://pokeapi.co/api/v2/pokemon/4")
 <details>
     <summary>Otros métodos HTTP</summary>
 
-En esta unidad solo pedimos datos con `GET`, que es el método que usa `fetch()` por defecto. Pero las APIs también permiten crear, modificar o borrar datos usando otros métodos:
+En esta unidad principalmente pedimos datos con `GET`, que es el método que usa `fetch()` por defecto. Pero las APIs también permiten ejecutar acciones o crear, modificar y borrar datos usando otros métodos:
 
 | Método | Uso |
 |---|---|
 | `GET` | Obtener datos |
-| `POST` | Crear un dato nuevo |
+| `POST` | Enviar datos o ejecutar una acción (por ejemplo, crear un recurso o incrementar un contador) |
 | `PUT` / `PATCH` | Modificar un dato existente |
 | `DELETE` | Borrar un dato |
 
+Para usar un método distinto de `GET`, se pasa un segundo argumento a `fetch()` con un objeto de opciones donde se indica `method`:
+
 ```js
-// ejemplo de POST, enviando datos en JSON
-await fetch("https://ejemplo.com/api/contactos", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ nombre: "Juan" }),
-});
+// ejemplo de POST sin body (por ejemplo, registrar un voto o acción)
+async function enviarVoto(id) {
+    const respuesta = await fetch(`https://ejemplo.com/api/votos/${id}`, {
+        method: "POST",
+    });
+    const datos = await respuesta.json();
+    console.log(datos);
+}
+```
+
+Si además hace falta enviar datos en el pedido, se agregan `headers` y `body` en JSON:
+
+```js
+// ejemplo de POST enviando datos en JSON
+async function crearContacto(nombre) {
+    const respuesta = await fetch("https://ejemplo.com/api/contactos", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ nombre }),
+    });
+    const datos = await respuesta.json();
+    console.log(datos);
+}
 ```
 
 </details>
