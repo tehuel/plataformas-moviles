@@ -67,8 +67,6 @@ pokemon.types[0].type.name    // "fire"
 
 > Cuando pedimos datos a una API con `fetch`, la conversión de texto a objeto la hace `respuesta.json()`, que vemos en [6.3](/temas/6-api/3-pedidos-http/).
 
----
-
 ## Detalles adicionales
 
 <details>

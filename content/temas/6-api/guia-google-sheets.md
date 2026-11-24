@@ -86,8 +86,6 @@ Podemos ver un ejemplo completo en funcionamiento que genera una tabla y permite
 
 [Ver demo: API con Google Sheets](/demos/google-sheets.html)
 
----
-
 ## Detalles adicionales
 
 <details>

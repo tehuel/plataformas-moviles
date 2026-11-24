@@ -159,8 +159,6 @@ Combinando varias clases `col-*` en un mismo elemento logramos que la cantidad d
 </div>
 ```
 
----
-
 ## Detalles adicionales
 
 <details>

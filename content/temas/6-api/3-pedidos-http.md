@@ -120,8 +120,6 @@ obtenerPokemon();
 
 Hay dos `await` porque son dos esperas distintas: primero llega la respuesta (con el código de estado) y después se termina de recibir y convertir el contenido.
 
----
-
 ## Detalles adicionales
 
 <details>

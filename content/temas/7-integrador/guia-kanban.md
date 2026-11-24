@@ -53,8 +53,6 @@ Cualquier herramienta de tablero sirve; las más prácticas para este proyecto s
 - **[Trello](https://trello.com/es)**: muy rápido y simple para empezar en minutos.
 - **[Notion](https://www.notion.so/)** o **[Jira](https://www.atlassian.com/es/software/jira)**: útiles si el equipo ya los conoce.
 
----
-
 ## Detalles adicionales
 
 <details>
@@ -72,8 +70,6 @@ Si cada integrante toma 4 tareas a la vez, todas quedan a medias y nada llega a 
 Si surgen muchas ideas o mejoras opcionales ("modo oscuro", "guardar favoritos", "filtros avanzados"), conviene crear una primera columna llamada **Backlog** (ideas futuras) separada de **Por hacer (esta semana)**. Así no se pierden las ideas pero el foco semanal queda claro.
 
 </details>
-
----
 
 ## Referencias
 

@@ -80,8 +80,6 @@ Podemos probar el ejemplo completo en funcionamiento (e inspeccionar el HTML com
 
 [Ver demo: Conexión con API (Lorem Picsum)](/demos/picsum.html)
 
----
-
 > Para sumar un spinner de carga y mostrar errores en pantalla si el pedido falla, ver la guía [Estados de carga y manejo de errores](/temas/6-api/guia-carga-y-errores/).
 
 ## Referencias

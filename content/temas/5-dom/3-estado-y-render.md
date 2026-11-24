@@ -98,8 +98,6 @@ Podemos ver este patrón completo en funcionamiento (agregar, completar, elimina
 
 [Ver demo: Lista de Tareas](/demos/tareas.html)
 
----
-
 ## Detalles adicionales
 
 <details>

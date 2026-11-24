@@ -165,8 +165,6 @@ existeElemento("Plutón", planetas); // false
 
 </details>
 
----
-
 ## Detalles adicionales
 
 <details>

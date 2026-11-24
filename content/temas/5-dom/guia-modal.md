@@ -31,8 +31,6 @@ Si el contenido no cambia (por ejemplo, un mensaje de ayuda o términos), se abr
 </div>
 ```
 
----
-
 ## 2. Desde JavaScript (contenido dinámico)
 
 Cuando mostramos datos variables (por ejemplo, el detalle al hacer clic en un elemento de una lista), usamos **un único modal** en el HTML y actualizamos su contenido en el DOM antes de abrirlo.

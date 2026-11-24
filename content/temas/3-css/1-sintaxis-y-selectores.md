@@ -115,8 +115,6 @@ Una forma muy clara de ver lo que se puede hacer con CSS es comparar cómo un mi
 
 Estos ejemplos muestran cómo el contenido y el diseño pueden ir separados, algo clave en desarrollo web.
 
----
-
 ## Detalles adicionales
 
 <details>

@@ -59,8 +59,6 @@ Recorremos la historia de los navegadores y las problemáticas que puede tener u
 
 Todas las tecnologías que componen la web están definidas por estándares, y eso permite la interoperabilidad y la compatibilidad entre dispositivos y navegadores.
 
----
-
 ## Detalles adicionales
 
 <details>

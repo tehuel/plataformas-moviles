@@ -38,8 +38,6 @@ Registra todos los pedidos HTTP que realiza la página: el documento HTML, hojas
 
 - Permite ver si un archivo no se encontró (error `404`), cuánto tardó en cargar o qué datos devolvió un servidor.
 
----
-
 ## Detalles adicionales
 
 <details>

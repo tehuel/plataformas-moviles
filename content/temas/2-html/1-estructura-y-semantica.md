@@ -151,8 +151,6 @@ Al escribir HTML incorporamos criterios básicos desde la base:
 - **Enlaces y botones descriptivos:** evitar textos genéricos como "clic acá" y preferir textos que indiquen qué hace o adónde lleva el enlace.
 - **Navegación por teclado y contraste:** asegurarse de que las acciones se puedan recorrer con `Tab` y que el texto sea legible frente al fondo.
 
----
-
 ## Detalles adicionales
 
 <details>

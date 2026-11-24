@@ -74,8 +74,6 @@ cargarDetalle();
 
 Una ventaja extra de usar query params es que la URL queda **compartible** y funciona al recargar la página (`F5`) o usar el botón *Atrás* del navegador.
 
----
-
 ## Detalles adicionales
 
 <details>
@@ -108,8 +106,6 @@ const url = `resultados.html?${params.toString()}`;
 ```
 
 </details>
-
----
 
 ## Referencias
 

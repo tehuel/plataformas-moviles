@@ -50,8 +50,6 @@ personaje.vidas;   // 4
 personaje.hermano; // "Luigi"
 ```
 
----
-
 ## Detalles adicionales
 
 <details>

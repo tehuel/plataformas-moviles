@@ -97,8 +97,6 @@ Además de componentes, Bootstrap incluye [clases utilitarias](https://getbootst
 - **[Texto](https://getbootstrap.com/docs/5.3/utilities/text/)**: alineación y estilo como `text-center` o `fw-bold`.
 - **[Visibilidad (`d-none`)](https://getbootstrap.com/docs/5.3/utilities/display/)**: oculta un elemento (muy útil para mostrar u ocultar un spinner o alerta desde JavaScript).
 
----
-
 ## Detalles adicionales
 
 <details>

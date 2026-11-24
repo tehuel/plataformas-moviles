@@ -87,8 +87,6 @@ Para reaccionar a un evento asociamos una función —llamada **_manejador de ev
 
 > Notá que a `addEventListener` le pasamos la **referencia** a la función (`clickHandler`, sin paréntesis), no el resultado de llamarla (`clickHandler()`).
 
----
-
 ## Detalles adicionales
 
 <details>

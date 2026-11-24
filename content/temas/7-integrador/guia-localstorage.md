@@ -68,8 +68,6 @@ function agregarFavorito(item) {
 }
 ```
 
----
-
 ## Detalles adicionales
 
 <details>
@@ -93,8 +91,6 @@ Es muy útil para depurar si un dato se guardó mal o para probar cómo se compo
 - **`sessionStorage`**: funciona exactamente igual que `localStorage` (`setItem`, `getItem`, `removeItem`), pero se borra automáticamente al cerrar la pestaña.
 
 </details>
-
----
 
 ## Referencias
 

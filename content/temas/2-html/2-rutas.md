@@ -60,8 +60,6 @@ Desde `mi-repositorio/tp-html/index.html`:
 - **Mayúsculas y minúsculas:** Windows no distingue entre `Foto.PNG` y `foto.png`, pero los servidores web (incluido GitHub Pages) **sí distinguen**. Conviene usar siempre nombres en minúscula y sin espacios.
 - **Barra inicial `/` en rutas de proyecto:** escribir `/img/foto.png` busca desde la raíz del dominio (`https://usuario.github.io/img/foto.png`), omitiendo el nombre del repositorio (`/mi-repositorio/`). Usar rutas relativas sin barra inicial (`img/foto.png` o `../img/foto.png`) evita este problema.
 
----
-
 ## Detalles adicionales
 
 <details>

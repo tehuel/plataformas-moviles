@@ -44,8 +44,6 @@ Todo el flujo básico se maneja desde el panel **Control de Código Fuente** (*S
 - **Dividir archivos o tareas**: coordinar en el [Tablero Kanban](/temas/7-integrador/guia-kanban/) quién trabaja en qué parte (por ejemplo, una persona en estilos/HTML y otra en la lógica de la API) reduce al mínimo los conflictos.
 - **No subir archivos rotos a `main`**: probar que la página cargue sin errores en DevTools antes de hacer `Push`.
 
----
-
 ## Detalles adicionales
 
 <details>
@@ -86,8 +84,6 @@ Los botones de VS Code ejecutan por detrás los comandos estándar de Git:
 | `Push` / `Sync Changes` | `git push` |
 
 </details>
-
----
 
 ## Referencias
 

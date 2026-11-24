@@ -80,7 +80,6 @@ El nombre del archivo debe ser `index.html`, y el contenido puede ser un HTML, p
 </html>
 ```
 
-
 ### 4. GitHub Pages
 
 Activar GitHub Pages.
@@ -113,12 +112,9 @@ Agregar link a detalles del repositorio.
 
 </details>
 
-
 ## Resultado
 
 Si acceden a la URL `https://{usuario}.github.io/plataformas-moviles-entregas` deberían ver la página publicada.
-
----
 
 ## Posibles problemas
 

@@ -75,8 +75,6 @@ El front-end y el back-end se comunican a través de la **API HTTP**, que funcio
 
 Una ventaja de esta división es que un mismo back-end puede atender a muchos front-ends distintos: una web, una app de Android y una de iOS pueden usar la misma API.
 
----
-
 ## Detalles adicionales
 
 <details>
