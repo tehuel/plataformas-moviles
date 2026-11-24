@@ -1,8 +1,9 @@
 {{- define "main" }}
 
-	<div class="h-100 text-center d-flex flex-column justify-content-center">
-		<h1 class="display-3">404 | Not Found</h1>
-		<p class="lead">Página No Encontrada</p>
+	<div class="h-100 text-center d-flex flex-column justify-content-center align-items-center">
+		<h1 class="display-3">Error 404</h1>
+		<p class="lead">Página no encontrada.</p>
+		<a class="btn btn-primary mt-2" href="{{ .Site.Home.RelPermalink }}">Volver al inicio</a>
 	</div>
 
 {{- end }}
