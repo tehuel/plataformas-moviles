@@ -1,21 +1,23 @@
 ---
-title: "Unidad 7: Trabajo Integrador"
+title: "Unidad 7: Trabajo integrador"
+weight: 70
+tipo: "tp"
 ---
 
 Este trabajo reúne **todos los temas vistos durante el año** y se realiza en **equipo**.
 Se organiza en **iteraciones** para que puedan planificar, avanzar y mejorar de manera ordenada.
 
-## Organización del Proyecto
+## Organización del proyecto
 
 - Formato de trabajo: iterativo e incremental.
 - Duración: iteraciones de 1 semana
-- Dinámica: 
-	- 1 semana para trabajar en cada iteración.
-	- Al final de cada iteración, reunión breve en clase para revisar avances, corregir y definir objetivos para la próxima.
+- Dinámica:
+  - 1 semana para trabajar en cada iteración.
+  - Al final de cada iteración, reunión breve en clase para revisar avances, corregir y definir objetivos para la próxima.
 
 El objetivo es que vivan un proceso real de trabajo en equipo: planificar, desarrollar, resolver problemas y mejorar.
 
-## Equipos, Temas y Alcance
+## Equipos, temas y alcance
 
 - Cada equipo elige el tema de su proyecto.
 - Lo ideal son equipos de hasta 3 integrantes.
@@ -34,7 +36,7 @@ Dentro de los requisitos técnicos que debe cumplir el proyecto se espera:
 
 Queda fuera del alcance:
 
-- Desarrollar un backend o una API propia (salvo que ya exista y se acuerde con los docentes).
+- Desarrollar un backend o una API propia (salvo que ya exista y se acuerde con los docentes). Si necesitan publicar datos propios sin armar un servidor, pueden usar la guía [Usar Google Sheets como API](/temas/6-api/guia-google-sheets/).
 - Implementar lógica muy compleja.
 
 ## Seguimiento
@@ -46,6 +48,8 @@ Cada equipo deberá usar un tablero de tareas (estilo Kanban) para organizar:
 - Estado de avance.
 
 La herramienta la elige el equipo (puede ser Trello, Jira, Notion, GitHub Projects, etc.). El tablero se usará también para mostrar el progreso durante las reuniones de revisión.
+
+Para organizar el trabajo en equipo y resolver necesidades frecuentes del proyecto, consultar las guías de apoyo al pie de esta página: [GitHub dentro de VS Code](/temas/7-integrador/guia-github-vscode/), [Tablero Kanban de Tareas](/temas/7-integrador/guia-kanban/), [Persistencia en el Navegador (`localStorage`)](/temas/7-integrador/guia-localstorage/) y [Parámetros en la URL (Query Params)](/temas/7-integrador/guia-query-params/).
 
 ## Evaluación
 

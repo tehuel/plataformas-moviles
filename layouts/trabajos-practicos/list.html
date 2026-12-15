@@ -1,21 +1,46 @@
 {{- define "main" }}
 
 	{{ partial "breadcrumb.html" . }}
-	
+
 	<div class="text-center border-bottom mb-4">
 		<h1 class="display-3">{{ .Title }}</h1>
 	</div>
 
-	<div class="content my-4">
-		{{ .Content }}		
-	</div>
+	{{ with .Content }}
+		<div class="content my-4">
+			{{ . }}
+		</div>
+	{{ end }}
 
-    {{ range where .Site.Pages "Params.tags" "intersect" (slice "tp") }}
-        <h2>
-            <a href="{{ .RelPermalink }}">
-                {{ .Title }}
-            </a>
-        </h2>
-    {{ end }}
+	{{ with .Site.GetPage "/temas" }}
+		{{ range .Sections.ByWeight }}
+			{{ $unidad := . }}
+			{{ $items := slice }}
+			{{ range $unidad.RegularPages.ByWeight }}
+				{{ if eq .Params.tipo "tp" }}
+					{{ $items = $items | append . }}
+				{{ end }}
+			{{ end }}
+
+			{{ $esUnidadTp := eq $unidad.Params.tipo "tp" }}
+			{{ if or (gt (len $items) 0) $esUnidadTp }}
+				<section>
+					<h2 class="mt-5 mb-3">{{ $unidad.Title }}</h2>
+					{{ range $items }}
+						<h3 class="h4 mb-3">
+							<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+							{{ partial "badges.html" . }}
+						</h3>
+					{{ end }}
+					{{ if $esUnidadTp }}
+						<h3 class="h4 mb-3">
+							<a href="{{ $unidad.RelPermalink }}">{{ $unidad.Title }}</a>
+							{{ partial "badges.html" $unidad }}
+						</h3>
+					{{ end }}
+				</section>
+			{{ end }}
+		{{ end }}
+	{{ end }}
 
 {{- end }}

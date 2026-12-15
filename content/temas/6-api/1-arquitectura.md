@@ -1,6 +1,11 @@
 ---
 title: "6.1: Arquitectura"
+weight: 10
+tipo: "apunte"
+opcional: false
 ---
+
+Cuando los datos de una aplicación viven fuera de nuestro código —en otro servidor o servicio— necesitamos reglas claras para que dos sistemas distintos puedan comunicarse.
 
 ## Interfaces
 
@@ -21,7 +26,7 @@ Ejemplos de APIs:
 
 - APIs de Acceso al Hardware: Para poder acceder a los datos de sensores y dispositivos. Para prender un LED en Arduino, o conocer el porcentaje de batería restante en Android.
 - APIs del Sistema Operativo: Para interactuar de manera directa con el OS, dibujar ventanas, acceder a archivos y procesos.
-- APIs de una Plataforma: Para acceder a características de la plataforma. En la web tenemos el Canvas, el DOM, Audio, USB, etc.
+- APIs de una Plataforma: Para acceder a características de la plataforma. En la web tenemos el Canvas, [el DOM](/temas/5-dom/1-dom-y-eventos/#el-dom-como-api-del-navegador), Audio, USB, etc.
 
 ## APIs HTTP
 
@@ -33,7 +38,7 @@ Ejemplos de APIs HTTP:
 - [API de Google Maps](https://developers.google.com/maps/documentation)
 - [API de Mercado Pago](https://www.mercadopago.com.ar/developers/es/reference)
 
-## Diagrama
+## Relación entre interfaces y APIs
 
 Yendo desde lo más general hacia lo más específico, podemos pensar la relación entre Interfaces, APIs y APIs HTTP como se ve en el diagrama
 
@@ -53,7 +58,7 @@ Yendo desde lo más general hacia lo más específico, podemos pensar la relaci�
 +---------------------------------------+
 ```
 
-## Arquitectura de una Aplicación: Front-end y Back-end
+## Front-end y back-end
 
 Las aplicaciones que usan una API HTTP suelen dividirse en dos partes, cada una con su propia responsabilidad:
 
@@ -70,8 +75,6 @@ El front-end y el back-end se comunican a través de la **API HTTP**, que funcio
 
 Una ventaja de esta división es que un mismo back-end puede atender a muchos front-ends distintos: una web, una app de Android y una de iOS pueden usar la misma API.
 
----
-
 ## Detalles adicionales
 
 <details>
@@ -86,3 +89,8 @@ La forma de organizar las aplicaciones fue cambiando con el tiempo:
 ![Comparativa visual entre una arquitectura monolítica y una arquitectura de microservicios](/img/monolito-microservicios.png "Comparativa entre arquitecturas monolítica y de microservicios")
 
 </details>
+
+## Referencias
+
+- [MDN — Introducción a las APIs web](https://developer.mozilla.org/es/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
+- [MDN — Arquitectura cliente-servidor](https://developer.mozilla.org/es/docs/Learn/Server-side/First_steps/Client-Server_overview)

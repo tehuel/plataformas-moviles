@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Demo: Loading y Manejo de Errores</title>
+</head>
+<body class="container py-5" style="max-width: 540px;">
+    <h1 class="h3 mb-2">Demo: Loading y Manejo de Errores</h1>
+    <p class="text-muted small mb-4">
+        Probá buscar <code>pikachu</code> (éxito), <code>no-existe</code> (error 404) o activar el modo
+        <strong>Offline</strong> en DevTools → Network para ver el error de red.
+    </p>
+
+    <form id="formBusqueda" class="input-group mb-4">
+        <input id="inputNombre" type="text" class="form-control" placeholder="Ej: pikachu, charmander o no-existe" required>
+        <button id="btnBuscar" type="submit" class="btn btn-primary">Buscar</button>
+    </form>
+
+    <div id="spinner" class="text-center my-4 d-none">
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Cargando...</span>
+        </div>
+    </div>
+
+    <div id="error" class="alert alert-danger d-none" role="alert"></div>
+
+    <div id="resultado"></div>
+
+    <script>
+        const formulario = document.querySelector("#formBusqueda");
+        const inputNombre = document.querySelector("#inputNombre");
+        const btnBuscar = document.querySelector("#btnBuscar");
+        const spinner = document.querySelector("#spinner");
+        const alertaError = document.querySelector("#error");
+        const contenedor = document.querySelector("#resultado");
+
+        function renderizarPokemon(pokemon) {
+            const card = document.createElement("div");
+            card.className = "card text-center";
+
+            const img = document.createElement("img");
+            img.src = pokemon.sprites.front_default;
+            img.alt = pokemon.name;
+            img.className = "mx-auto mt-3";
+            img.style.width = "120px";
+
+            const body = document.createElement("div");
+            body.className = "card-body";
+
+            const titulo = document.createElement("h2");
+            titulo.className = "h5 card-title text-capitalize";
+            titulo.textContent = pokemon.name;
+
+            const info = document.createElement("p");
+            info.className = "card-text text-muted mb-0";
+            info.textContent = `ID #${pokemon.id} · Altura: ${pokemon.height} · Peso: ${pokemon.weight}`;
+
+            body.append(titulo, info);
+            card.append(img, body);
+            contenedor.append(card);
+        }
+
+        async function buscarPokemon(nombre) {
+            // 1. Preparar estado de carga
+            spinner.classList.remove("d-none");
+            alertaError.classList.add("d-none");
+            contenedor.textContent = "";
+            btnBuscar.disabled = true;
+
+            try {
+                // 2. Hacer el pedido y verificar estado HTTP
+                const respuesta = await fetch(`https://pokeapi.co/api/v2/pokemon/${nombre.toLowerCase()}`);
+
+                if (!respuesta.ok) {
+                    if (respuesta.status === 404) {
+                        throw new Error(`No se encontró ningún Pokémon llamado "${nombre}".`);
+                    }
+                    throw new Error(`Error del servidor (código ${respuesta.status}).`);
+                }
+
+                const pokemon = await respuesta.json();
+
+                // 3a. Éxito: mostrar datos en el DOM
+                renderizarPokemon(pokemon);
+            } catch (error) {
+                // 3b. Error: mostrar alerta en el DOM
+                console.error("Error al consultar la API:", error);
+                alertaError.textContent = error.message || "No se pudo conectar con el servidor.";
+                alertaError.classList.remove("d-none");
+            } finally {
+                // 4. Finalizar: ocultar spinner y reactivar botón
+                spinner.classList.add("d-none");
+                btnBuscar.disabled = false;
+            }
+        }
+
+        formulario.addEventListener("submit", (evento) => {
+            evento.preventDefault();
+            const nombre = inputNombre.value.trim();
+            if (nombre) {
+                buscarPokemon(nombre);
+            }
+        });
+    </script>
+</body>
+</html>

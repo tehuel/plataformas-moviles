@@ -1,3 +1,3 @@
 ---
-title: "Presentaciones de CSS"
+title: "Presentaciones"
 ---

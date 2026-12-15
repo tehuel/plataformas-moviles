@@ -1,12 +1,29 @@
 ---
-title: "Unidad 5: DOM"
+title: "Unidad 5: DOM y eventos"
+weight: 50
 ---
 
-## Esquema
+Ya podemos programar lógica y manejar datos en JavaScript, pero todo ocurre aislado en la consola: la página HTML sigue quieta.
 
-- Interfaces y APIs
-- Uso del DOM
-	- Organización en árbol
-	- Búsqueda y selección
-	- Creación, clonación y eliminación
-- Eventos
+- ¿Cómo lee y modifica JavaScript el documento HTML que ya dibujó el navegador?
+- ¿Cómo reaccionamos a lo que hace el usuario (clics, escritura, formularios)?
+- Cuando la página tiene muchos elementos dinámicos, ¿cómo evitamos que cambiar el HTML a mano se vuelva un caos?
+
+A través del **DOM** y los **eventos** conectamos JavaScript con la página para volverla interactiva, y con el patrón **Estado → Render** mantenemos la interfaz ordenada.
+
+<details>
+<summary>Esquema de la unidad</summary>
+
+- **DOM y Eventos básicos**
+  - El DOM como API del navegador y organización en árbol
+  - Búsqueda y modificación de elementos
+  - Eventos básicos (`click` y `addEventListener`)
+- **DOM Dinámico y Formularios**
+  - Creación, inserción y eliminación de elementos
+  - Eventos de formularios (`input`, `submit`, `preventDefault`)
+- **Estado, Render y Eventos Dinámicos**
+  - Patrón Estado → Render
+  - Eventos en elementos dinámicos y filtrado sin perder datos
+  - Guía opcional: modales con Bootstrap
+
+</details>

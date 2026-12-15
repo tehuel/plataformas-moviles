@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo: Estado, Render y Eventos Dinámicos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <main class="container my-4 my-md-5" style="max-width: 680px;">
+    <h1>Lista de Tareas</h1>
+    <p class="text-body-secondary">
+      Demo del patrón <strong>Estado → Render</strong> y eventos en elementos creados dinámicamente.
+    </p>
+
+    <div class="card">
+      <div class="card-body">
+        <form id="form-tarea" class="mb-3">
+          <label for="input-tarea" class="form-label">Nueva tarea</label>
+          <div class="input-group">
+            <input type="text" id="input-tarea" class="form-control" placeholder="Ej: Practicar eventos del DOM" required>
+            <button type="submit" class="btn btn-primary">Agregar</button>
+          </div>
+        </form>
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="check-pendientes">
+            <label class="form-check-label" for="check-pendientes">
+              Mostrar solo pendientes
+            </label>
+          </div>
+          <span id="contador" class="badge text-bg-secondary"></span>
+        </div>
+
+        <ul id="lista-tareas" class="list-group"></ul>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // 1. Estado en memoria (única fuente de verdad)
+    let tareas = [
+      { id: 1, texto: "Repasar HTML y CSS", completada: true },
+      { id: 2, texto: "Practicar DOM y eventos", completada: false },
+      { id: 3, texto: "Preparar consumo de APIs", completada: false },
+    ];
+    let siguienteId = 4;
+    let soloPendientes = false;
+
+    const formTarea = document.querySelector('#form-tarea');
+    const inputTarea = document.querySelector('#input-tarea');
+    const checkPendientes = document.querySelector('#check-pendientes');
+    const listaTareas = document.querySelector('#lista-tareas');
+    const contador = document.querySelector('#contador');
+
+    // 2. Renderizar el estado en el DOM
+    function mostrarListado() {
+      listaTareas.innerHTML = "";
+
+      const tareasVisibles = soloPendientes
+        ? tareas.filter((tarea) => !tarea.completada)
+        : tareas;
+
+      const pendientes = tareas.filter((tarea) => !tarea.completada).length;
+      contador.textContent = `${pendientes} pendiente(s)`;
+
+      if (tareasVisibles.length === 0) {
+        const liVacio = document.createElement('li');
+        liVacio.className = "list-group-item text-center text-body-secondary";
+        liVacio.textContent = "No hay tareas para mostrar.";
+        listaTareas.append(liVacio);
+        return;
+      }
+
+      tareasVisibles.forEach((tarea) => {
+        const li = document.createElement('li');
+        li.className = "list-group-item d-flex justify-content-between align-items-center gap-2";
+
+        const texto = document.createElement('span');
+        texto.textContent = tarea.texto;
+        if (tarea.completada) {
+          texto.classList.add('text-decoration-line-through', 'text-body-secondary');
+        }
+
+        const acciones = document.createElement('div');
+        acciones.className = "d-flex gap-2";
+
+        // Botón dinámico: cambiar estado de esta tarea
+        const btnCompletar = document.createElement('button');
+        btnCompletar.type = "button";
+        btnCompletar.className = tarea.completada
+          ? "btn btn-sm btn-outline-secondary"
+          : "btn btn-sm btn-outline-success";
+        btnCompletar.textContent = tarea.completada ? "Desmarcar" : "Completar";
+        btnCompletar.addEventListener('click', () => {
+          tarea.completada = !tarea.completada;
+          mostrarListado();
+        });
+
+        // Botón dinámico: eliminar esta tarea por su id
+        const btnEliminar = document.createElement('button');
+        btnEliminar.type = "button";
+        btnEliminar.className = "btn btn-sm btn-outline-danger";
+        btnEliminar.textContent = "Eliminar";
+        btnEliminar.addEventListener('click', () => {
+          tareas = tareas.filter((item) => item.id !== tarea.id);
+          mostrarListado();
+        });
+
+        acciones.append(btnCompletar, btnEliminar);
+        li.append(texto, acciones);
+        listaTareas.append(li);
+      });
+    }
+
+    // 3. Eventos globales: actualizan el estado y vuelven a renderizar
+    formTarea.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const texto = inputTarea.value.trim();
+      if (!texto) return;
+
+      tareas.push({ id: siguienteId++, texto, completada: false });
+      inputTarea.value = "";
+      mostrarListado();
+    });
+
+    checkPendientes.addEventListener('change', () => {
+      soloPendientes = checkPendientes.checked;
+      mostrarListado();
+    });
+
+    // Render inicial
+    mostrarListado();
+  </script>
+</body>
+
+</html>

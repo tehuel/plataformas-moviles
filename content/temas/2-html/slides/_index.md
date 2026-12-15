@@ -1,5 +1,5 @@
 ---
-title: "Presentación HTML"
+title: "Presentación"
 outputs:
   - "Reveal"
 ---
