@@ -5,7 +5,7 @@ tipo: "apunte"
 opcional: false
 ---
 
-Para controlar cómo se ve una página sin mezclar el diseño dentro del HTML usamos **CSS** (*Cascading Style Sheets*). El primer desafío es conectar ambos lenguajes e indicar con precisión a qué elementos aplicar cada estilo.
+Para controlar cómo se ve una página sin mezclar el diseño dentro del HTML usamos **CSS** (*Cascading Style Sheets*, Hojas de Estilo en Cascada). El primer desafío es conectar ambos lenguajes e indicar con precisión a qué elementos aplicar cada estilo.
 
 ## Puesta en marcha
 
@@ -28,7 +28,7 @@ Existen tres maneras de incluir CSS en un archivo HTML:
 
 ## Lenguaje CSS
 
-Sintaxis de CSS, con los nombres apropiados:
+Al separar el CSS del HTML, cada regla necesita indicar dos cosas: **qué** elemento queremos estilizar (el selector) y **cómo** queremos que se vea (las declaraciones de propiedad y valor).
 
 ![Anatomía de una regla CSS: selector, declaración, propiedad y valor](/img/regla-css.png)
 
@@ -37,6 +37,8 @@ El procesamiento de CSS se hace en orden: en igualdad de condiciones, lo que se 
 Para un listado completo se puede consultar la [documentación de referencia de selectores](https://developer.mozilla.org/es/docs/Learn/CSS/Building_blocks/Selectors), y también la [documentación de referencia del lenguaje CSS completo](https://developer.mozilla.org/es/docs/Web/CSS/Reference).
 
 ## Selectores
+
+Los selectores vinculan las reglas CSS con los elementos del HTML: responden a la pregunta *¿qué queremos estilizar?*. Según cuán amplio o específico sea lo que queremos modificar, usamos distintos tipos de selectores.
 
 ### Selectores Básicos
 

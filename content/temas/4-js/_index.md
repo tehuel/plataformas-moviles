@@ -1,6 +1,9 @@
 ---
 title: "Unidad 4: JavaScript"
 weight: 40
+memes:
+  - src: "/img/js-libros.png"
+    alt: "Comparación humorística de grosor entre los libros JavaScript: The Good Parts y JavaScript: The Definitive Guide"
 ---
 
 Con HTML y CSS logramos páginas estructuradas y responsivas, pero siguen siendo documentos estáticos: no calculan, no toman decisiones ni manejan datos que cambian.

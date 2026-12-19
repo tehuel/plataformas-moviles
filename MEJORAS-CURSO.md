@@ -6,7 +6,7 @@ Objetivo rector: **que cada tema se entienda de la forma más simple posible**, 
 
 ## 1. Correcciones rápidas y bugs
 
-- [ ] **Botón de presentaciones roto en U3** (`3-css/slides/_index.md`): eliminar el archivo vacío (hoy genera un botón *"Ver Presentaciones"* que lleva a una página en blanco) y definir si se mantiene `slides/` para U1–U2 o se retira Reveal.js.
+- [x] **Botón de presentaciones roto en U3** (`3-css/slides/_index.md`): resuelto al retirar `slides/` y Reveal.js.
 - [ ] **Mixed Content en TP de API** (`6-api/tp-api.md`): cambiar el enlace `http://api-plataformas-moviles.apps.tec4.ar/` a `https://` para que no falle al publicar en GitHub Pages.
 - [ ] **Bug `splice` + filtro en Estado → Render** (`5-dom/3-estado-y-render.md`): reemplazar `tareas.splice(indice, 1)` por `tareas = tareas.filter((item) => item !== tarea)` (evita borrar el ítem equivocado con filtro activo y elimina un método no visto en U4).
 - [ ] **Consistencia de API DOM moderna**:
@@ -17,7 +17,7 @@ Objetivo rector: **que cada tema se entienda de la forma más simple posible**, 
   - `3-css/tp-bootstrap-grilla.md`: alinear el HTML inicial con el apunte (`col-*` en vez de `col`, quitar `container-sm g-0` y `<meta http-equiv="X-UA-Compatible">`).
   - `4-js/2-listas.md`: corregir variables sin declarar en el bloque `<details>` (`listaDeNumeros`, `nuevaLista`).
   - `5-dom/tp-tablero.md`: agregar `id`s faltantes en el HTML inicial de puntajes y botones.
-  - `3-css/slides/1-css/_index.md`: corregir `:focused` → `:focus` (si se conservan slides).
+  - ~~`3-css/slides/1-css/_index.md`: corregir `:focused` → `:focus`~~ *(resuelto al retirar slides)*.
 
 ---
 

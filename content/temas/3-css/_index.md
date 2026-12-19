@@ -1,6 +1,9 @@
 ---
 title: "Unidad 3: CSS y diseño responsivo"
 weight: 30
+memes:
+  - src: "/img/css-peter.gif"
+    alt: "Animación humorística sobre ajustar estilos en CSS"
 ---
 
 Con HTML tenemos estructura y significado, pero la página se ve como un documento plano de los años 90 y tiene que funcionar en pantallas completamente distintas.

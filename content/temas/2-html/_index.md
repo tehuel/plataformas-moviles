@@ -1,6 +1,9 @@
 ---
 title: "Unidad 2: HTML"
 weight: 20
+memes:
+  - src: "/img/html-tatoo.jpg"
+    alt: "Imagen humorística de un tatuaje en la nuca con las etiquetas HTML </head> y <body>"
 ---
 
 El navegador recibe un documento desde un servidor, pero un archivo de texto plano no alcanza. ¿Cómo le decimos qué es cada parte del contenido?

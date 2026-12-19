@@ -1,6 +1,9 @@
 ---
 title: "Unidad 5: DOM y eventos"
 weight: 50
+memes:
+  - src: "/img/dom-toretto.jpg"
+    alt: "Meme de Dominic Toretto: Cuando te dicen que el DOM es un árbol de nodos padre, hijos y hermanos — En el DOM, lo más importante es la familia"
 ---
 
 Ya podemos programar lógica y manejar datos en JavaScript, pero todo ocurre aislado en la consola: la página HTML sigue quieta.

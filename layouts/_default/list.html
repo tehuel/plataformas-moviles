@@ -6,15 +6,11 @@
 		<h1 class="display-3">{{ .Title }}</h1>
 	</div>
 
+	{{ partial "memes.html" . }}
+
 	{{ with .Content }}
 		<div class="content my-4">
 			{{ . }}
-		</div>
-	{{ end }}
-
-	{{ with .GetPage "slides" }}
-		<div class="my-3">
-			<a class="btn btn-outline-secondary btn-sm" href="{{ .RelPermalink }}">Ver {{ .Title }}</a>
 		</div>
 	{{ end }}
 
