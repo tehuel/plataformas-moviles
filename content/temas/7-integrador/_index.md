@@ -2,6 +2,9 @@
 title: "Unidad 7: Trabajo integrador"
 weight: 70
 tipo: "tp"
+memes:
+  - src: "/img/this-is-fine.png"
+    alt: "Meme 'This is fine' del perro tomando café en una habitación en llamas"
 ---
 
 Este trabajo reúne **todos los temas vistos durante el año** y se realiza en **equipo**.

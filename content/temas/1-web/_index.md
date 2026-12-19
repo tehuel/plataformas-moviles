@@ -1,6 +1,9 @@
 ---
 title: "Unidad 1: La web y el entorno de trabajo"
 weight: 10
+memes:
+  - src: "/img/git-fire.svg"
+    alt: "Cartel humorístico de emergencia: In case of fire — 1. git commit, 2. git push, 3. leave building"
 ---
 
 Queremos desarrollar aplicaciones para "plataformas móviles", pero ¿qué es exactamente una plataforma móvil y qué no? ¿Qué línea podemos trazar para distinguir una de otra?

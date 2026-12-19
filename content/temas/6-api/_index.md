@@ -1,6 +1,9 @@
 ---
 title: "Unidad 6: APIs HTTP"
 weight: 60
+memes:
+  - src: "/img/homero-front-back.jpg"
+    alt: "Meme de Homero Simpson comparando el front-end prolijo frente al usuario y el back-end improvisado detrás"
 ---
 
 Nuestras aplicaciones ya son responsivas e interactivas, pero todos los datos están escritos a mano en nuestro código.
