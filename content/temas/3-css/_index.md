@@ -4,8 +4,6 @@ weight: 30
 memes:
   - src: "/img/css-peter.gif"
     alt: "Animación humorística sobre ajustar estilos en CSS"
-  - src: "/img/media-query.jpg"
-    alt: "Juego de palabras visual sobre media queries: una media con la palabra QUERY"
 ---
 
 Con HTML tenemos estructura y significado, pero la página se ve como un documento plano de los años 90 y tiene que funcionar en pantallas completamente distintas.
