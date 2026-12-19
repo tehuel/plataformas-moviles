@@ -6,6 +6,8 @@
 		<h1 class="display-3">{{ .Title }}</h1>
 	</div>
 
+	{{ partial "memes.html" . }}
+
 	{{ with .Content }}
 		<div class="content my-4">
 			{{ . }}
