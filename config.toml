@@ -3,7 +3,6 @@ languageCode = 'es-AR'
 defaultContentLanguage = 'es'
 title = 'Plataformas Móviles'
 disableKinds = ['taxonomy', 'term']
-theme = ["reveal-hugo"]
 [params]
 	repository = 'https://github.com/tehuel/plataformas-moviles'
 
@@ -24,9 +23,3 @@ theme = ["reveal-hugo"]
 
 [markup.goldmark.parser.attribute]
 	block = true
-[outputFormats.Reveal]
-	mediaType = "text/html"
-	isHTML = true
-
-[params.reveal_hugo]
-	theme = "simple"

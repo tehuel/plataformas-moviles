@@ -12,12 +12,6 @@
 		</div>
 	{{ end }}
 
-	{{ with .GetPage "slides" }}
-		<div class="my-3">
-			<a class="btn btn-outline-secondary btn-sm" href="{{ .RelPermalink }}">Ver {{ .Title }}</a>
-		</div>
-	{{ end }}
-
 	{{ if .RegularPages }}
 		<div class="my-4">
 			{{ range .RegularPages.ByWeight }}
